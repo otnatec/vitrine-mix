@@ -40,12 +40,16 @@ export function discountPercent(current: number, original?: number | null): numb
 }
 
 export const site = {
-  name: 'Vitrine Mix',
-  tagline: 'Achados e ofertas do Mercado Livre em um só lugar',
+  name: 'Vitrini Mix',
+  slogan: 'Achados que facilitam sua vida!',
+  tagline: 'Achados que facilitam sua vida!',
   description:
-    'A Vitrine Mix é uma vitrine multicategorias que reúne produtos e oportunidades do Mercado Livre. Compare, descubra e acesse ofertas com transparência.',
-  url: 'https://vitrine-mix.pages.dev',
-  email: 'contato@vitrinemix.com.br',
-  instagram: 'https://instagram.com/vitrinemix',
+    'A Vitrini Mix é uma vitrine de achadinhos e oportunidades. Encontre produtos de diversas categorias e compre com segurança no Mercado Livre.',
+  url: 'https://vitrine-mixx.otnatec.workers.dev',
+  email: 'contato@vitrinimix.com.br',
+  instagram: 'https://instagram.com/vitrinimix',
+  facebook: 'https://facebook.com/vitrinimix',
+  youtube: 'https://youtube.com/@vitrinimix',
+  pinterest: 'https://pinterest.com/vitrinimix',
   whatsapp: 'https://wa.me/5500000000000'
 };

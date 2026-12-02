@@ -1,45 +1,39 @@
----
+﻿---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { site } from '@/utils/data';
 ---
 <BaseLayout
   title="Aviso de Afiliados"
-  description="Aviso de afiliados da Vitrine Mix. Transparência sobre links de afiliado e comissões em compras no Mercado Livre."
+  description="Aviso de afiliados da Vitrini Mix. Transparência sobre links de afiliado e comissões em compras no Mercado Livre."
 >
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Aviso de Afiliados</span></nav>
       <h1>Aviso de Afiliados</h1>
-      <p>Transparência sobre como a Vitrine Mix monetiza seu conteúdo.</p>
+      <p>Transparência sobre como a Vitrini Mix monetiza seu conteúdo.</p>
     </div>
   </section>
   <section class="section">
     <div class="container content">
       <div class="card box">
         <p>A <strong>{site.name}</strong> participa de programas de afiliados, incluindo programas relacionados ao Mercado Livre.</p>
-
         <h2>O que isso significa</h2>
         <p>Alguns links deste site são links de afiliado. Quando você clica em um desses links e realiza uma compra qualificada, podemos receber uma comissão.</p>
-
         <h2>Custo para você</h2>
         <p><strong>Não há custo adicional</strong> para você. O preço pago é o mesmo praticado na plataforma de destino, conforme as condições do vendedor/Marketplace.</p>
-
         <h2>Independência e responsabilidade</h2>
         <ul>
-          <li>A Vitrine Mix não é proprietária dos produtos anunciados por terceiros.</li>
+          <li>A Vitrini Mix não é proprietária dos produtos anunciados por terceiros.</li>
           <li>Preços, disponibilidade, frete, garantia e entrega são de responsabilidade do vendedor/Marketplace no Mercado Livre.</li>
           <li>Recomendamos sempre conferir as informações atualizadas na página do produto antes de comprar.</li>
         </ul>
-
         <h2>Por que usamos links de afiliado</h2>
         <p>As comissões ajudam a manter o site, produzir conteúdo e melhorar a curadoria de produtos. Nosso compromisso é com a transparência.</p>
-
         <p>Em caso de dúvidas, fale conosco: <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
       </div>
     </div>
   </section>
 </BaseLayout>
-
 <style>
   .content { max-width: 820px; }
   .box { padding: 2rem; }

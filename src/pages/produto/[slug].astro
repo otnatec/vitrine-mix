@@ -23,7 +23,6 @@ const breadcrumbLd = {
   ]
 };
 
-// Product schema: only real, known info. No fake ratings/availability.
 const productLd = {
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -33,21 +32,10 @@ const productLd = {
   sku: product.id,
   category: category?.name,
   brand: { '@type': 'Brand', name: 'Produto no Mercado Livre' },
-  offers: {
-    '@type': 'Offer',
-    url: canonical,
-    priceCurrency: 'BRL',
-    price: product.priceCurrent
-  }
+  offers: { '@type': 'Offer', url: canonical, priceCurrency: 'BRL', price: product.priceCurrent }
 };
 ---
-<BaseLayout
-  title={product.name}
-  description={product.description}
-  image={product.image}
-  type="product"
-  jsonLd={[breadcrumbLd, productLd]}
->
+<BaseLayout title={product.name} description={product.description} image={product.image} type="product" jsonLd={[breadcrumbLd, productLd]}>
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -82,18 +70,17 @@ const productLd = {
         </div>
 
         <a class="btn btn-primary cta" href={product.affiliateLink} target="_blank" rel="sponsored nofollow noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
           Confira no Mercado Livre
         </a>
 
-        <div class="disclosure-box">
-          <strong>Transparência:</strong> este é um link de afiliado. A Vitrine Mix pode receber comissão por compras qualificadas, sem custo adicional para você. A venda, entrega e garantia são responsabilidade do vendedor/Marketplace no Mercado Livre.
-        </div>
+        <button class="btn btn-outline fav-btn-page" type="button" id="fav-page-btn"
+          data-fav={JSON.stringify({id: product.id, name: product.name, url: `/produto/${product.slug}/`, image: product.image, price: formatBRL(product.priceCurrent)})}>
+          Salvar nos favoritos
+        </button>
 
-        <div class="share">
-          <span>Compartilhar:</span>
-          <a href={`https://wa.me/?text=${encodeURIComponent(product.name + ' - ' + canonical)}`} target="_blank" rel="noopener noreferrer" class="share-btn">WhatsApp</a>
-          <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(canonical)}`} target="_blank" rel="noopener noreferrer" class="share-btn">Facebook</a>
-          <a href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(product.name)}&url=${encodeURIComponent(canonical)}`} target="_blank" rel="noopener noreferrer" class="share-btn">X</a>
+        <div class="disclosure-box">
+          <strong>Transparência:</strong> este é um link de afiliado. A Vitrini Mix pode receber comissão por compras qualificadas, sem custo adicional para você. A venda, entrega e garantia são responsabilidade do vendedor/Marketplace no Mercado Livre.
         </div>
       </div>
     </div>
@@ -116,6 +103,20 @@ const productLd = {
   )}
 </BaseLayout>
 
+<script>
+  const KEY = 'vitrini_favs';
+  const getFavs = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
+  const setFavs = (v) => localStorage.setItem(KEY, JSON.stringify(v));
+  const btn = document.getElementById('fav-page-btn');
+  btn?.addEventListener('click', () => {
+    const data = JSON.parse(btn.getAttribute('data-fav') || '{}');
+    const favs = getFavs();
+    if (!favs.find(f => f.id === data.id)) { favs.push(data); setFavs(favs); }
+    btn.textContent = 'Salvo nos favoritos';
+    window.dispatchEvent(new Event('vitrini:fav-updated'));
+  });
+</script>
+
 <style>
   .product-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
   .gallery { position: relative; background: #fff; }
@@ -129,17 +130,8 @@ const productLd = {
   .original { font-size: 1.1rem; color: var(--muted); text-decoration: line-through; }
   .save { color: #137333; font-weight: 600; font-size: 0.92rem; margin: 0.35rem 0 0; }
   .price-note { font-size: 0.82rem; color: var(--muted); margin: 0.5rem 0 0; }
-  .cta { width: 100%; font-size: 1rem; padding: 1rem; }
-  .disclosure-box {
-    font-size: 0.88rem; color: #42566f; background: #f7faff; border: 1px solid #dce8f6;
-    padding: 1rem; border-radius: 10px; line-height: 1.55;
-  }
-  .share { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; font-size: 0.88rem; color: var(--muted); }
-  .share-btn {
-    padding: 0.35rem 0.7rem; border: 1px solid var(--border); border-radius: 6px;
-    font-size: 0.82rem; font-weight: 600; color: var(--navy); background: #fff;
-  }
-  .share-btn:hover { background: #eef4fc; }
+  .cta, .fav-btn-page { width: 100%; font-size: 1rem; padding: 1rem; }
+  .disclosure-box { font-size: 0.88rem; color: #42566f; background: #f7faff; border: 1px solid #dce8f6; padding: 1rem; border-radius: 10px; line-height: 1.55; }
   .section-alt { background: #eef3fa; }
   @media (max-width: 850px) { .product-layout { grid-template-columns: 1fr; } }
 </style>

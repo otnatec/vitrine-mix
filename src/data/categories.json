@@ -1,37 +1,51 @@
-[
+﻿[
   {
     "slug": "eletronicos-tecnologia",
     "name": "Eletrônicos e Tecnologia",
-    "description": "Gadgets, acessórios e dispositivos para o dia a dia digital."
+    "description": "Gadgets, acessórios e dispositivos para o dia a dia digital.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+    "icon": "laptop"
   },
   {
     "slug": "casa-decoracao",
     "name": "Casa e Decoração",
-    "description": "Itens para deixar sua casa mais bonita, organizada e funcional."
+    "description": "Itens para deixar sua casa mais bonita, organizada e funcional.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
+    "icon": "home"
   },
   {
     "slug": "beleza-cuidados-pessoais",
     "name": "Beleza e Cuidados Pessoais",
-    "description": "Produtos para autocuidado, bem-estar e rotina de beleza."
+    "description": "Produtos para autocuidado, bem-estar e rotina de beleza.",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
+    "icon": "sparkles"
   },
   {
     "slug": "moda-acessorios",
     "name": "Moda e Acessórios",
-    "description": "Peças e acessórios para compor looks com estilo e praticidade."
+    "description": "Peças e acessórios para compor looks com estilo e praticidade.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "icon": "shirt"
   },
   {
     "slug": "ferramentas",
     "name": "Ferramentas",
-    "description": "Ferramentas e equipamentos para reparos, obras e projetos."
+    "description": "Ferramentas e equipamentos para reparos, obras e projetos.",
+    "image": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80",
+    "icon": "wrench"
   },
   {
     "slug": "pet-shop",
     "name": "Pet Shop",
-    "description": "Produtos para o conforto, alimentação e cuidado dos seus pets."
+    "description": "Produtos para o conforto, alimentação e cuidado dos seus pets.",
+    "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80",
+    "icon": "paw"
   },
   {
     "slug": "ofertas-oportunidades",
     "name": "Ofertas e Oportunidades",
-    "description": "Seleção de achados e oportunidades com bom custo-benefício."
+    "description": "Achados com bom custo-benefício e oportunidades selecionadas.",
+    "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=800&q=80",
+    "icon": "tag"
   }
 ]

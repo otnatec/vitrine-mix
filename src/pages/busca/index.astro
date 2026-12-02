@@ -1,18 +1,18 @@
----
+﻿---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProductCard from '@/components/ProductCard.astro';
 import { allProducts, categories } from '@/utils/data';
 ---
 <BaseLayout
   title="Buscar produtos"
-  description="Busque produtos na Vitrine Mix por nome e filtre por categoria ou preço."
+  description="Busque produtos na Vitrini Mix por nome e filtre por categoria ou preço."
   noindex={true}
 >
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Busca</span></nav>
       <h1>Buscar produtos</h1>
-      <p>Encontre produtos por nome, categoria e faixa de preço.</p>
+      <p>Encontre produtos por nome, categoria e ordenação.</p>
     </div>
   </section>
 
@@ -22,7 +22,7 @@ import { allProducts, categories } from '@/utils/data';
         <form id="search-form" class="filters" role="search" onsubmit="return false;">
           <label class="field field-grow">
             <span>Buscar por nome</span>
-            <input id="q" name="q" type="search" placeholder="Ex: fone, luminária, pet..." autocomplete="off" />
+            <input id="q" name="q" type="search" placeholder="Ex: fone, air fryer, pet..." autocomplete="off" />
           </label>
           <label class="field">
             <span>Categoria</span>
@@ -127,9 +127,7 @@ import { allProducts, categories } from '@/utils/data';
   .search-panel { padding: 1.25rem; margin-bottom: 1rem; }
   .filters { display: grid; grid-template-columns: 1fr 220px 200px; gap: 1rem; align-items: end; }
   .field { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.88rem; font-weight: 600; color: var(--navy); }
-  .field input, .field select {
-    padding: 0.7rem 0.8rem; border: 1px solid var(--border); border-radius: 8px; font: inherit; font-weight: 400; color: var(--text); background: #fff;
-  }
+  .field input, .field select { padding: 0.7rem 0.8rem; border: 1px solid var(--border); border-radius: 8px; font: inherit; font-weight: 400; color: var(--text); background: #fff; }
   .count { margin: 0 0 1rem; }
   @media (max-width: 800px) { .filters { grid-template-columns: 1fr 1fr; } .field-grow { grid-column: span 2; } }
   @media (max-width: 500px) { .filters { grid-template-columns: 1fr; } .field-grow { grid-column: span 1; } }

@@ -1,73 +1,81 @@
----
+﻿---
 import { categories, site } from '@/utils/data';
 const year = new Date().getFullYear();
+const instLinks = [
+  { href: '/sobre/', label: 'Sobre Nós' },
+  { href: '/politica-de-privacidade/', label: 'Política de Privacidade' },
+  { href: '/aviso-de-afiliados/', label: 'Aviso de Afiliados' },
+  { href: '/contato/', label: 'Contato' }
+];
 ---
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand">
-      <a class="brand" href="/">
-        <span class="brand-mark">VM</span>
-        <span class="brand-name">{site.name}</span>
+      <a class="brand" href="/" aria-label={site.name}>
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="44" height="44" viewBox="0 0 64 64" fill="none">
+            <path d="M14 22h36l-3 30H17L14 22z" fill="#FFC400"/>
+            <path d="M24 22V16a8 8 0 0116 0v6" stroke="#FFC400" stroke-width="4" stroke-linecap="round"/>
+            <path d="M26 36l5 5 9-10" stroke="#061A38" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Vitrini <span>Mix</span></span>
+          <span class="brand-slogan">{site.slogan}</span>
+        </span>
       </a>
-      <p>{site.description}</p>
-      <p class="disclosure">
-        <strong>Aviso:</strong> a Vitrine Mix participa de programas de afiliados. Podemos receber comissão por compras qualificadas realizadas através dos nossos links, sem custo adicional para você.
-      </p>
-    </div>
-
-    <div>
-      <h4>Categorias</h4>
-      <ul>
-        {categories.slice(0, 6).map((c) => <li><a href={`/categoria/${c.slug}/`}>{c.name}</a></li>)}
-      </ul>
+      <p class="footer-desc">Sua vitrine de achadinhos e oportunidades. Produtos selecionados para você comprar com segurança no Mercado Livre.</p>
     </div>
 
     <div>
       <h4>Institucional</h4>
       <ul>
-        <li><a href="/sobre/">Sobre</a></li>
-        <li><a href="/contato/">Contato</a></li>
-        <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
-        <li><a href="/aviso-de-afiliados/">Aviso de Afiliados</a></li>
+        {instLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
       </ul>
     </div>
 
     <div>
-      <h4>Contato</h4>
+      <h4>Categorias</h4>
       <ul>
-        <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
-        <li><a href={site.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>
-        <li><a href={site.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        {categories.map((c) => <li><a href={`/categoria/${c.slug}/`}>{c.name}</a></li>)}
       </ul>
     </div>
+
+    <div>
+      <h4>Siga-nos nas redes sociais</h4>
+      <div class="socials">
+        <a href={site.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href={site.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.5v-7l6.3 3.5-6.3 3.5z"/></svg></a>
+        <a href={site.pinterest} target="_blank" rel="noopener noreferrer" aria-label="Pinterest" title="Pinterest"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0a12 12 0 00-4.37 23.17c-.1-.94-.2-2.38.04-3.4l1.4-5.96s-.36-.72-.36-1.78c0-1.66.96-2.9 2.16-2.9 1.02 0 1.52.77 1.52 1.68 0 1.03-.65 2.56-.99 3.98-.28 1.19.6 2.16 1.78 2.16 2.13 0 3.77-2.25 3.77-5.5 0-2.87-2.06-4.88-5-4.88-3.41 0-5.42 2.56-5.42 5.2 0 1.03.4 2.13.89 2.73.1.12.11.22.08.34l-.33 1.36c-.05.22-.18.27-.41.16-1.53-.71-2.49-2.95-2.49-4.75 0-3.86 2.81-7.41 8.09-7.41 4.25 0 7.56 3.03 7.56 7.08 0 4.22-2.66 7.62-6.36 7.62-1.24 0-2.41-.65-2.81-1.41l-.76 2.9c-.28 1.07-1.03 2.41-1.53 3.23A12 12 0 1012 0z"/></svg></a>
+      </div>
+    </div>
   </div>
+
   <div class="container footer-bottom">
-    <p>&copy; {year} {site.name}. Todos os direitos reservados.</p>
-    <p>Os produtos são vendidos e entregues por terceiros no Mercado Livre. Preços e disponibilidade podem mudar.</p>
+    <p class="disclosure">Esta é uma loja de afiliados do Mercado Livre. Compras realizadas através dos links podem gerar comissão para nós, sem custo adicional para você.</p>
+    <p class="copy">© {year} Vitrini Mix. Todos os direitos reservados.</p>
   </div>
 </footer>
 
 <style>
-  .site-footer { background: var(--navy); color: #d7e3f3; padding: 3rem 0 0; margin-top: 2rem; }
-  .footer-grid { display: grid; gap: 2rem; grid-template-columns: 1.4fr 1fr 1fr 1fr; }
-  .brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 800; color: #fff; margin-bottom: 0.75rem; }
-  .brand-mark {
-    width: 38px; height: 38px; border-radius: 10px; background: var(--yellow); color: var(--navy);
-    display: grid; place-items: center; font-size: 0.9rem; font-weight: 900;
-  }
-  .brand-name { font-size: 1.3rem; }
-  .footer-brand p { font-size: 0.92rem; margin: 0 0 0.75rem; color: #c5d5ea; }
-  .disclosure { font-size: 0.82rem !important; color: #b3c7de !important; background: rgba(255,255,255,.05); padding: 0.75rem; border-radius: 8px; }
-  h4 { color: #fff; font-size: 0.95rem; margin: 0 0 0.75rem; text-transform: uppercase; letter-spacing: .04em; }
-  ul { display: flex; flex-direction: column; gap: 0.4rem; }
-  a { color: #cddbeb; font-size: 0.9rem; }
-  a:hover { color: var(--yellow); }
-  .footer-bottom {
-    border-top: 1px solid rgba(255,255,255,.12); margin-top: 2rem; padding: 1.25rem 0;
-    display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
-    font-size: 0.82rem; color: #a9bfd8;
-  }
-  .footer-bottom p { margin: 0; }
-  @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+  .site-footer { background: var(--navy); color: #dce8f6; padding: 3.5rem 0 0; margin-top: 0; }
+  .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1.2fr 1fr; gap: 2.5rem; padding-bottom: 2.5rem; }
+  .brand { display: inline-flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
+  .brand-name { display: block; font-size: 1.7rem; font-weight: 800; line-height: 1; color: #fff; }
+  .brand-name span { color: var(--yellow); }
+  .brand-slogan { display: block; font-size: 0.72rem; color: #c5d5ea; margin-top: 0.15rem; }
+  .footer-desc { font-size: 0.92rem; line-height: 1.65; color: #b9cce2; max-width: 34ch; }
+  h4 { color: #fff; font-size: 0.95rem; margin-bottom: 1rem; }
+  ul { display: flex; flex-direction: column; gap: 0.55rem; }
+  ul a { font-size: 0.9rem; color: #c5d5ea; }
+  ul a:hover { color: var(--yellow); }
+  .socials { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+  .socials a { width: 42px; height: 42px; background: rgba(255,255,255,.08); border-radius: 10px; display: grid; place-items: center; color: #fff; transition: .2s; }
+  .socials a:hover { background: var(--yellow); color: var(--navy); transform: translateY(-2px); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,.12); padding: 1.25rem 0 2rem; text-align: center; }
+  .disclosure { font-size: 0.84rem; color: #a9bfd8; max-width: 900px; margin: 0 auto 0.6rem; }
+  .copy { font-size: 0.84rem; color: #8fa6c4; margin: 0; }
+  @media (max-width: 980px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; gap: 2rem; } .footer-desc { max-width: none; } }
 </style>

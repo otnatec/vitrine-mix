@@ -1,4 +1,5 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://vitrine-mix.pages.dev/sitemap-index.xml
+Sitemap: https://vitrine-mixx.otnatec.workers.dev/sitemap-index.xml
+

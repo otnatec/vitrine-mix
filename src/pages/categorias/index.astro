@@ -1,29 +1,32 @@
----
+﻿---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { categories, getProductsByCategory } from '@/utils/data';
 ---
 <BaseLayout
   title="Categorias"
-  description="Explore todas as categorias da Vitrine Mix: eletrônicos, casa, beleza, moda, ferramentas, pet shop e ofertas."
+  description="Explore todas as categorias da Vitrini Mix: eletrônicos, casa, beleza, moda, ferramentas, pet shop e ofertas."
 >
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Categorias</span></nav>
       <h1>Categorias</h1>
-      <p>Escolha uma categoria para explorar os produtos selecionados pela Vitrine Mix.</p>
+      <p>Escolha uma categoria para explorar os achadinhos selecionados pela Vitrini Mix.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
-      <div class="grid grid-cats">
+      <div class="grid grid-cats-page">
         {categories.map((c) => {
           const count = getProductsByCategory(c.slug).length;
           return (
             <a class="card cat-card" href={`/categoria/${c.slug}/`}>
-              <h2>{c.name}</h2>
-              <p>{c.description}</p>
-              <span class="count">{count} {count === 1 ? 'produto' : 'produtos'}</span>
+              <div class="cat-img"><img src={c.image} alt={c.name} loading="lazy" width="600" height="400" /></div>
+              <div class="cat-body">
+                <h2>{c.name}</h2>
+                <p>{c.description}</p>
+                <span class="count">{count} {count === 1 ? 'produto' : 'produtos'}</span>
+              </div>
             </a>
           );
         })}
@@ -33,8 +36,13 @@ import { categories, getProductsByCategory } from '@/utils/data';
 </BaseLayout>
 
 <style>
-  .cat-card { padding: 1.5rem; display: flex; flex-direction: column; gap: 0.4rem; }
-  .cat-card h2 { font-size: 1.15rem; margin: 0; }
-  .cat-card p { color: var(--muted); font-size: 0.92rem; margin: 0; flex: 1; }
-  .count { font-size: 0.8rem; font-weight: 700; color: var(--navy); background: #eef4fc; padding: 0.25rem 0.6rem; border-radius: 999px; align-self: flex-start; margin-top: 0.25rem; }
+  .grid-cats-page { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+  .cat-card { display:flex; flex-direction:column; }
+  .cat-img { aspect-ratio: 16/10; overflow:hidden; background:#f3f6fb; }
+  .cat-img img { width:100%; height:100%; object-fit:cover; transition:transform .35s; }
+  .cat-card:hover .cat-img img { transform: scale(1.03); }
+  .cat-body { padding:1.25rem; display:flex; flex-direction:column; gap:.4rem; flex:1; }
+  .cat-body h2 { font-size:1.15rem; margin:0; }
+  .cat-body p { color:var(--muted); font-size:.92rem; margin:0; flex:1; }
+  .count { font-size:.8rem; font-weight:700; color:var(--navy); background:#eef4fc; padding:.25rem .6rem; border-radius:999px; align-self:flex-start; margin-top:.25rem; }
 </style>

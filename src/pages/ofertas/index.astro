@@ -1,4 +1,4 @@
----
+﻿---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProductCard from '@/components/ProductCard.astro';
 import { getOfferProducts } from '@/utils/data';
@@ -10,21 +10,21 @@ const offers = getOfferProducts().sort((a, b) => {
 });
 ---
 <BaseLayout
-  title="Ofertas e Oportunidades"
-  description="Veja produtos com preço anterior informado e oportunidades selecionadas pela Vitrine Mix no Mercado Livre."
+  title="Ofertas em Destaque"
+  description="Confira as ofertas e oportunidades selecionadas pela Vitrini Mix. Produtos com ótimos achados no Mercado Livre."
 >
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Ofertas</span></nav>
-      <h1>Ofertas e Oportunidades</h1>
-      <p>Produtos com desconto calculado com base no preço anterior informado no cadastro. Confira os detalhes no Mercado Livre antes de finalizar a compra.</p>
+      <h1>🔥 Ofertas em Destaque</h1>
+      <p>Achadinhos e oportunidades selecionadas para você. Confira os detalhes no Mercado Livre antes de finalizar a compra.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
       <div class="notice">
-        <strong>Aviso:</strong> preços e disponibilidade mudam no Mercado Livre. A Vitrine Mix não vende diretamente os produtos; ao clicar, você será direcionado ao Mercado Livre por um link de afiliado.
+        <strong>Aviso:</strong> preços e disponibilidade mudam no Mercado Livre. A Vitrini Mix não vende diretamente os produtos; ao clicar, você será direcionado ao Mercado Livre por um link de afiliado.
       </div>
       {offers.length > 0 ? (
         <div class="grid grid-products">
