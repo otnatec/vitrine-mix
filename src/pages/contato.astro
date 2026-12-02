@@ -1,0 +1,79 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/utils/data';
+---
+<BaseLayout
+  title="Contato"
+  description="Fale com a Vitrine Mix. Tire dúvidas, envie sugestões ou reporte um problema com algum link."
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Contato</span></nav>
+      <h1>Contato</h1>
+      <p>Tem alguma dúvida, sugestão ou encontrou um problema em algum link? Fale com a gente.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="card box">
+        <h2>Canais</h2>
+        <ul class="channels">
+          <li>
+            <span class="label">E-mail</span>
+            <a href={`mailto:${site.email}`}>{site.email}</a>
+          </li>
+          <li>
+            <span class="label">WhatsApp</span>
+            <a href={site.whatsapp} target="_blank" rel="noopener noreferrer">Enviar mensagem</a>
+          </li>
+          <li>
+            <span class="label">Instagram</span>
+            <a href={site.instagram} target="_blank" rel="noopener noreferrer">@vitrinemix</a>
+          </li>
+        </ul>
+        <p class="muted small">Substitua os contatos de exemplo pelos seus canais reais no arquivo <code>src/utils/data.ts</code>.</p>
+      </div>
+
+      <div class="card box">
+        <h2>Envie uma mensagem</h2>
+        <p class="muted">Este formulário é um modelo estático. Para receber mensagens, conecte-o a um serviço como Formspree, Netlify Forms ou endpoint próprio.</p>
+        <form class="form" name="contato" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contato" />
+          <label>
+            <span>Nome</span>
+            <input type="text" name="nome" required autocomplete="name" />
+          </label>
+          <label>
+            <span>E-mail</span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>
+            <span>Mensagem</span>
+            <textarea name="mensagem" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.5rem; align-items: start; }
+  .box { padding: 1.5rem; }
+  .box h2 { font-size: 1.3rem; margin-bottom: 1rem; }
+  .channels { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1rem; }
+  .channels li { display: flex; flex-direction: column; gap: 0.15rem; }
+  .label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .channels a { color: #1a4f8a; font-weight: 600; }
+  .small { font-size: 0.85rem; }
+  .form { display: flex; flex-direction: column; gap: 0.9rem; margin-top: 1rem; }
+  .form label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.88rem; font-weight: 600; color: var(--navy); }
+  .form input, .form textarea {
+    padding: 0.7rem 0.8rem; border: 1px solid var(--border); border-radius: 8px;
+    font: inherit; font-weight: 400; color: var(--text);
+  }
+  .form input:focus, .form textarea:focus { outline: 2px solid var(--yellow); border-color: var(--yellow); }
+  @media (max-width: 800px) { .contact-grid { grid-template-columns: 1fr; } }
+</style>

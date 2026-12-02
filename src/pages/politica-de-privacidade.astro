@@ -1,0 +1,55 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/utils/data';
+---
+<BaseLayout
+  title="Política de Privacidade"
+  description="Política de Privacidade da Vitrine Mix. Saiba como tratamos dados de navegação, cookies e contato."
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Política de Privacidade</span></nav>
+      <h1>Política de Privacidade</h1>
+      <p>Última atualização: 02 de dezembro de 2026.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container content">
+      <div class="card box">
+        <p>A <strong>{site.name}</strong> respeita sua privacidade. Esta política descreve, de forma geral, como informações podem ser tratadas ao usar este site.</p>
+
+        <h2>1. Dados coletados</h2>
+        <p>Podemos coletar dados fornecidos por você ao entrar em contato (nome, e-mail e mensagem). Também podemos coletar dados técnicos de navegação, como páginas acessadas, dispositivo, navegador e endereço IP, por meio de ferramentas de análise, quando habilitadas.</p>
+
+        <h2>2. Uso das informações</h2>
+        <p>As informações podem ser usadas para responder contatos, melhorar o site, entender o desempenho do conteúdo e manter a segurança.</p>
+
+        <h2>3. Cookies</h2>
+        <p>Cookies são pequenos arquivos armazenados no seu navegador. Eles podem ser usados para funcionalidades básicas, medição de audiência e desempenho. Você pode gerenciar cookies nas configurações do seu navegador.</p>
+
+        <h2>4. Links de terceiros</h2>
+        <p>Nosso site contém links para o Mercado Livre e outras plataformas. Ao clicar nesses links, você estará sujeito às políticas e termos desses terceiros. Recomendamos que leia as políticas de privacidade deles.</p>
+
+        <h2>5. Compartilhamento</h2>
+        <p>Não vendemos seus dados pessoais. Podemos compartilhar informações quando necessário para operação do site, cumprimento de obrigação legal ou com seu consentimento.</p>
+
+        <h2>6. Segurança</h2>
+        <p>Adotamos medidas razoáveis para proteger as informações, mas nenhum sistema é 100% seguro. Evite enviar dados sensíveis pelos canais de contato.</p>
+
+        <h2>7. Seus direitos</h2>
+        <p>Você pode solicitar informações, correção ou exclusão de dados pessoais fornecidos por você, conforme a legislação aplicável (LGPD).</p>
+
+        <h2>8. Contato</h2>
+        <p>Para dúvidas sobre privacidade, entre em contato pelo e-mail <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content { max-width: 820px; }
+  .box { padding: 2rem; }
+  .box h2 { font-size: 1.2rem; margin-top: 1.5rem; }
+  .box p, .box li { color: #33465e; }
+  .box a { color: #1a4f8a; font-weight: 600; }
+</style>

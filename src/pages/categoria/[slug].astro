@@ -1,0 +1,102 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import { categories, getProductsByCategory, site } from '@/utils/data';
+
+export function getStaticPaths() {
+  return categories.map((c) => ({ params: { slug: c.slug }, props: { category: c } }));
+}
+
+const { category } = Astro.props;
+const products = getProductsByCategory(category.slug);
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: `${site.url}/` },
+    { '@type': 'ListItem', position: 2, name: 'Categorias', item: `${site.url}/categorias/` },
+    { '@type': 'ListItem', position: 3, name: category.name, item: `${site.url}/categoria/${category.slug}/` }
+  ]
+};
+---
+<BaseLayout
+  title={category.name}
+  description={`${category.description} Confira a seleção da Vitrine Mix.`}
+  jsonLd={breadcrumbLd}
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Início</a><span>/</span><a href="/categorias/">Categorias</a><span>/</span><span aria-current="page">{category.name}</span>
+      </nav>
+      <h1>{category.name}</h1>
+      <p>{category.description}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <p class="muted">{products.length} {products.length === 1 ? 'produto' : 'produtos'}</p>
+        <div class="toolbar-controls">
+          <label>
+            <span class="sr-only">Ordenar</span>
+            <select id="sort" class="control">
+              <option value="featured">Destaques</option>
+              <option value="price-asc">Menor preço</option>
+              <option value="price-desc">Maior preço</option>
+              <option value="name">Nome A-Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      {products.length > 0 ? (
+        <div class="grid grid-products" id="product-grid">
+          {products.map((p) => (
+            <div class="product-item" data-price={p.priceCurrent} data-name={p.name.toLowerCase()} data-featured={p.featured ? '1' : '0'}>
+              <ProductCard product={p} />
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div class="empty-state">
+          <p>Nenhum produto nesta categoria no momento.</p>
+          <a class="btn btn-primary btn-sm" href="/categorias/">Ver outras categorias</a>
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const sort = document.getElementById('sort') as HTMLSelectElement | null;
+  const grid = document.getElementById('product-grid');
+  sort?.addEventListener('change', () => {
+    if (!grid) return;
+    const items = Array.from(grid.querySelectorAll('.product-item')) as HTMLElement[];
+    const val = sort.value;
+    items.sort((a, b) => {
+      const pa = parseFloat(a.dataset.price || '0');
+      const pb = parseFloat(b.dataset.price || '0');
+      const na = a.dataset.name || '';
+      const nb = b.dataset.name || '';
+      const fa = a.dataset.featured === '1' ? 0 : 1;
+      const fb = b.dataset.featured === '1' ? 0 : 1;
+      if (val === 'price-asc') return pa - pb;
+      if (val === 'price-desc') return pb - pa;
+      if (val === 'name') return na.localeCompare(nb, 'pt-BR');
+      return fa - fb || na.localeCompare(nb, 'pt-BR');
+    });
+    items.forEach((i) => grid.appendChild(i));
+  });
+</script>
+
+<style>
+  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+  .toolbar p { margin: 0; }
+  .control {
+    padding: 0.6rem 0.8rem; border: 1px solid var(--border); border-radius: 8px;
+    font: inherit; background: #fff; color: var(--text);
+  }
+</style>

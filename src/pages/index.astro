@@ -1,0 +1,172 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import { categories, getFeaturedProducts, getOfferProducts, site } from '@/utils/data';
+
+const featured = getFeaturedProducts().slice(0, 4);
+const offers = getOfferProducts().slice(0, 4);
+---
+<BaseLayout
+  title="Vitrine Mix — Achados e ofertas do Mercado Livre"
+  description="Descubra produtos em diversas categorias e encontre oportunidades no Mercado Livre com curadoria da Vitrine Mix. Transparência, praticidade e boas escolhas."
+>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Loja virtual multicategorias</p>
+        <h1>Encontre produtos e oportunidades em um só lugar</h1>
+        <p class="lead">
+          A {site.name} reúne uma seleção de produtos de diversas categorias para você comparar, descobrir novidades e acessar ofertas no Mercado Livre com praticidade.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/ofertas/">Ver ofertas</a>
+          <a class="btn btn-outline hero-outline" href="/categorias/">Explorar categorias</a>
+        </div>
+        <p class="hero-note">Compras realizadas no Mercado Livre. Podemos receber comissão como afiliados, sem custo extra para você.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card">
+          <div class="visual-top">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="visual-title">Vitrine Mix</span>
+          </div>
+          <div class="visual-grid">
+            <div class="v-item"><div class="v-img"></div><div class="v-line"></div><div class="v-line short"></div></div>
+            <div class="v-item"><div class="v-img"></div><div class="v-line"></div><div class="v-line short"></div></div>
+            <div class="v-item"><div class="v-img"></div><div class="v-line"></div><div class="v-line short"></div></div>
+            <div class="v-item"><div class="v-img"></div><div class="v-line"></div><div class="v-line short"></div></div>
+          </div>
+          <div class="visual-cta">Confira no Mercado Livre</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Categorias</h2>
+          <p>Navegue por temas e encontre o que você procura.</p>
+        </div>
+        <a class="btn btn-outline btn-sm" href="/categorias/">Ver todas</a>
+      </div>
+      <div class="grid grid-cats">
+        {categories.map((c) => (
+          <a class="card cat-card" href={`/categoria/${c.slug}/`}>
+            <div class="cat-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <h3>{c.name}</h3>
+            <p>{c.description}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Produtos em destaque</h2>
+          <p>Seleção curada pela Vitrine Mix. Itens de demonstração — substitua pelos seus produtos reais.</p>
+        </div>
+      </div>
+      <div class="grid grid-products">
+        {featured.map((p) => <ProductCard product={p} />)}
+      </div>
+    </div>
+  </section>
+
+  {offers.length > 0 && (
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Ofertas e oportunidades</h2>
+            <p>Produtos com preço anterior informado. Confira os detalhes antes de comprar.</p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="/ofertas/">Ver todas as ofertas</a>
+        </div>
+        <div class="grid grid-products">
+          {offers.map((p) => <ProductCard product={p} />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="section trust">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <div class="trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Transparência</h3>
+        <p>Informamos quando um link é de afiliado. Você compra no Mercado Livre com segurança.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
+        <h3>Curadoria prática</h3>
+        <p>Organizamos produtos por categorias para facilitar sua busca e comparação.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3>Rápido e leve</h3>
+        <p>Site estático otimizado para carregar rápido no celular e no computador.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #163a63 60%, var(--navy-2) 100%);
+    color: #fff; padding: 4rem 0;
+  }
+  .hero-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2.5rem; align-items: center; }
+  .eyebrow { color: var(--yellow); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 0.8rem; margin-bottom: 0.75rem; }
+  .hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 1rem; }
+  .lead { font-size: 1.1rem; color: #dce8f6; max-width: 60ch; margin-bottom: 1.5rem; }
+  .hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .hero-outline { border-color: #fff; color: #fff; }
+  .hero-outline:hover { background: #fff; color: var(--navy); }
+  .hero-note { font-size: 0.82rem; color: #b9cce2; margin: 0; max-width: 55ch; }
+  .visual-card {
+    background: #fff; color: var(--text); border-radius: 18px; padding: 1rem;
+    box-shadow: 0 20px 50px rgba(0,0,0,.25); max-width: 420px; margin-left: auto;
+  }
+  .visual-top { display: flex; align-items: center; gap: 0.4rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border); margin-bottom: 0.75rem; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #dbe4ef; }
+  .dot:nth-child(1) { background: #ff6b6b; } .dot:nth-child(2) { background: var(--yellow); } .dot:nth-child(3) { background: #51cf66; }
+  .visual-title { margin-left: auto; font-weight: 700; color: var(--navy); font-size: 0.85rem; }
+  .visual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .v-item { background: #f5f7fb; border-radius: 10px; padding: 0.5rem; }
+  .v-img { height: 70px; background: linear-gradient(135deg, #dce8f6, #eef3fa); border-radius: 6px; margin-bottom: 0.5rem; }
+  .v-line { height: 8px; background: #dbe4ef; border-radius: 4px; margin-bottom: 0.35rem; }
+  .v-line.short { width: 60%; background: var(--yellow-soft); }
+  .visual-cta {
+    margin-top: 0.75rem; background: var(--yellow); color: var(--navy); font-weight: 700;
+    text-align: center; padding: 0.6rem; border-radius: 8px; font-size: 0.85rem;
+  }
+  .section-alt { background: #eef3fa; }
+  .cat-card { padding: 1.25rem; display: flex; flex-direction: column; gap: 0.35rem; }
+  .cat-icon {
+    width: 52px; height: 52px; border-radius: 12px; background: #eef4fc; color: var(--navy);
+    display: grid; place-items: center; margin-bottom: 0.25rem;
+  }
+  .cat-card h3 { font-size: 1.02rem; margin: 0; }
+  .cat-card p { font-size: 0.88rem; color: var(--muted); margin: 0; }
+  .trust { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .trust-item { text-align: center; padding: 0.5rem; }
+  .trust-icon {
+    width: 56px; height: 56px; margin: 0 auto 0.75rem; border-radius: 50%;
+    background: #eef4fc; color: var(--navy); display: grid; place-items: center;
+  }
+  .trust-item h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+  .trust-item p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  @media (max-width: 850px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .visual-card { margin: 0; max-width: 380px; }
+    .trust-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+  }
+</style>

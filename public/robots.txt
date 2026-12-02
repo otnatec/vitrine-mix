@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vitrine-mix.pages.dev/sitemap-index.xml

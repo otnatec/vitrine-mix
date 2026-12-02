@@ -1,0 +1,111 @@
+---
+import { categories, site } from '@/utils/data';
+const path = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label={`${site.name} - página inicial`}>
+      <span class="brand-mark">VM</span>
+      <span class="brand-name">{site.name}</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+      <a href="/" class:list={{ active: path === '/' }}>Início</a>
+      <div class="nav-drop">
+        <a href="/categorias/" class:list={{ active: path.startsWith('/categoria') || path === '/categorias/' }}>Categorias</a>
+        <div class="drop-menu" aria-label="Lista de categorias">
+          {categories.map((c) => <a href={`/categoria/${c.slug}/`}>{c.name}</a>)}
+        </div>
+      </div>
+      <a href="/ofertas/" class:list={{ active: path === '/ofertas/' }}>Ofertas</a>
+      <a href="/sobre/" class:list={{ active: path === '/sobre/' }}>Sobre</a>
+      <a href="/contato/" class:list={{ active: path === '/contato/' }}>Contato</a>
+    </nav>
+
+    <form class="header-search" action="/busca/" method="get" role="search">
+      <label class="sr-only" for="q-header">Buscar produtos</label>
+      <input id="q-header" name="q" type="search" placeholder="Buscar produtos..." autocomplete="off" />
+      <button type="submit" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+    </form>
+  </div>
+</header>
+
+<script>
+  const btn = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('main-nav');
+  btn?.addEventListener('click', () => {
+    const open = nav?.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+</script>
+
+<style>
+  .site-header {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--navy); color: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,.15);
+  }
+  .header-inner {
+    display: flex; align-items: center; gap: 1.25rem;
+    padding: 0.85rem 0; flex-wrap: wrap;
+  }
+  .brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 800; color: #fff; }
+  .brand-mark {
+    width: 38px; height: 38px; border-radius: 10px; background: var(--yellow); color: var(--navy);
+    display: grid; place-items: center; font-size: 0.9rem; font-weight: 900; letter-spacing: -0.03em;
+  }
+  .brand-name { font-size: 1.35rem; letter-spacing: -0.02em; }
+  .main-nav { display: flex; align-items: center; gap: 0.25rem; margin-left: auto; }
+  .main-nav a {
+    padding: 0.55rem 0.75rem; border-radius: 8px; font-weight: 600; font-size: 0.92rem;
+    color: #e4ecf7; transition: background .15s, color .15s;
+  }
+  .main-nav a:hover, .main-nav a.active { background: rgba(255,255,255,.1); color: var(--yellow); }
+  .nav-drop { position: relative; }
+  .drop-menu {
+    display: none; position: absolute; top: 100%; left: 0; min-width: 240px;
+    background: #fff; color: var(--text); border-radius: 10px; padding: 0.5rem;
+    box-shadow: var(--shadow); border: 1px solid var(--border);
+  }
+  .drop-menu a { display: block; color: var(--text); padding: 0.5rem 0.7rem; font-size: 0.88rem; }
+  .drop-menu a:hover { background: #f0f4fa; color: var(--navy); }
+  .nav-drop:hover .drop-menu, .nav-drop:focus-within .drop-menu { display: block; }
+  .header-search {
+    display: flex; align-items: center; background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.15); border-radius: 10px; overflow: hidden;
+  }
+  .header-search input {
+    background: transparent; border: 0; color: #fff; padding: 0.55rem 0.75rem;
+    width: 180px; font-size: 0.9rem; outline: none;
+  }
+  .header-search input::placeholder { color: #b8c9de; }
+  .header-search button {
+    background: transparent; border: 0; color: #fff; padding: 0.55rem 0.7rem; cursor: pointer;
+    display: grid; place-items: center;
+  }
+  .header-search button:hover { color: var(--yellow); }
+  .menu-toggle {
+    display: none; margin-left: auto; background: transparent; border: 0; padding: 0.4rem; cursor: pointer;
+    flex-direction: column; gap: 5px;
+  }
+  .menu-toggle span { display: block; width: 26px; height: 2px; background: #fff; border-radius: 2px; }
+  @media (max-width: 980px) {
+    .menu-toggle { display: flex; }
+    .main-nav {
+      display: none; width: 100%; flex-direction: column; align-items: stretch;
+      background: var(--navy-2); padding: 0.75rem; border-radius: 10px; margin: 0;
+    }
+    .main-nav.open { display: flex; }
+    .main-nav a { padding: 0.7rem 0.75rem; }
+    .nav-drop .drop-menu { position: static; display: block; box-shadow: none; border: 0; background: transparent; padding: 0 0 0 0.75rem; }
+    .nav-drop .drop-menu a { color: #cddbeb; padding: 0.4rem 0.75rem; }
+    .header-search { width: 100%; order: 3; }
+    .header-search input { width: 100%; }
+  }
+</style>

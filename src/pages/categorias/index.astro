@@ -1,0 +1,40 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { categories, getProductsByCategory } from '@/utils/data';
+---
+<BaseLayout
+  title="Categorias"
+  description="Explore todas as categorias da Vitrine Mix: eletrônicos, casa, beleza, moda, ferramentas, pet shop e ofertas."
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Categorias</span></nav>
+      <h1>Categorias</h1>
+      <p>Escolha uma categoria para explorar os produtos selecionados pela Vitrine Mix.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-cats">
+        {categories.map((c) => {
+          const count = getProductsByCategory(c.slug).length;
+          return (
+            <a class="card cat-card" href={`/categoria/${c.slug}/`}>
+              <h2>{c.name}</h2>
+              <p>{c.description}</p>
+              <span class="count">{count} {count === 1 ? 'produto' : 'produtos'}</span>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .cat-card { padding: 1.5rem; display: flex; flex-direction: column; gap: 0.4rem; }
+  .cat-card h2 { font-size: 1.15rem; margin: 0; }
+  .cat-card p { color: var(--muted); font-size: 0.92rem; margin: 0; flex: 1; }
+  .count { font-size: 0.8rem; font-weight: 700; color: var(--navy); background: #eef4fc; padding: 0.25rem 0.6rem; border-radius: 999px; align-self: flex-start; margin-top: 0.25rem; }
+</style>

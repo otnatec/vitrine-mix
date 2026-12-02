@@ -1,0 +1,136 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import { allProducts, categories } from '@/utils/data';
+---
+<BaseLayout
+  title="Buscar produtos"
+  description="Busque produtos na Vitrine Mix por nome e filtre por categoria ou preço."
+  noindex={true}
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Busca</span></nav>
+      <h1>Buscar produtos</h1>
+      <p>Encontre produtos por nome, categoria e faixa de preço.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="search-panel card">
+        <form id="search-form" class="filters" role="search" onsubmit="return false;">
+          <label class="field field-grow">
+            <span>Buscar por nome</span>
+            <input id="q" name="q" type="search" placeholder="Ex: fone, luminária, pet..." autocomplete="off" />
+          </label>
+          <label class="field">
+            <span>Categoria</span>
+            <select id="cat" name="cat">
+              <option value="">Todas</option>
+              {categories.map((c) => <option value={c.slug}>{c.name}</option>)}
+            </select>
+          </label>
+          <label class="field">
+            <span>Ordenar</span>
+            <select id="sort" name="sort">
+              <option value="relevance">Relevância</option>
+              <option value="price-asc">Menor preço</option>
+              <option value="price-desc">Maior preço</option>
+              <option value="name">Nome A-Z</option>
+            </select>
+          </label>
+        </form>
+      </div>
+
+      <p id="result-count" class="muted count" aria-live="polite"></p>
+
+      <div class="grid grid-products" id="results">
+        {allProducts.map((p) => (
+          <div class="product-item"
+            data-name={p.name.toLowerCase()}
+            data-desc={p.description.toLowerCase()}
+            data-cat={p.category}
+            data-price={p.priceCurrent}
+            data-featured={p.featured ? '1' : '0'}
+          >
+            <ProductCard product={p} />
+          </div>
+        ))}
+      </div>
+      <div id="no-results" class="empty-state" hidden>
+        <p>Nenhum produto encontrado. Tente outro termo ou categoria.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const q = document.getElementById('q') as HTMLInputElement | null;
+  const cat = document.getElementById('cat') as HTMLSelectElement | null;
+  const sort = document.getElementById('sort') as HTMLSelectElement | null;
+  const items = Array.from(document.querySelectorAll('.product-item')) as HTMLElement[];
+  const count = document.getElementById('result-count');
+  const noResults = document.getElementById('no-results');
+  const grid = document.getElementById('results');
+
+  const params = new URLSearchParams(window.location.search);
+  if (q && params.get('q')) q.value = params.get('q') || '';
+  if (cat && params.get('cat')) cat.value = params.get('cat') || '';
+
+  function apply() {
+    const term = (q?.value || '').toLowerCase().trim();
+    const c = cat?.value || '';
+    const s = sort?.value || 'relevance';
+
+    const filtered = items.filter((el) => {
+      const name = el.dataset.name || '';
+      const desc = el.dataset.desc || '';
+      const matchesTerm = !term || name.includes(term) || desc.includes(term);
+      const matchesCat = !c || el.dataset.cat === c;
+      return matchesTerm && matchesCat;
+    });
+
+    filtered.sort((a, b) => {
+      const pa = parseFloat(a.dataset.price || '0');
+      const pb = parseFloat(b.dataset.price || '0');
+      const na = a.dataset.name || '';
+      const nb = b.dataset.name || '';
+      const fa = a.dataset.featured === '1' ? 0 : 1;
+      const fb = b.dataset.featured === '1' ? 0 : 1;
+      if (s === 'price-asc') return pa - pb;
+      if (s === 'price-desc') return pb - pa;
+      if (s === 'name') return na.localeCompare(nb, 'pt-BR');
+      return fa - fb || na.localeCompare(nb, 'pt-BR');
+    });
+
+    items.forEach((el) => { el.hidden = true; });
+    filtered.forEach((el) => { el.hidden = false; grid?.appendChild(el); });
+
+    const n = filtered.length;
+    if (count) count.textContent = `${n} ${n === 1 ? 'produto encontrado' : 'produtos encontrados'}`;
+    if (noResults) noResults.hidden = n !== 0;
+
+    const next = new URLSearchParams();
+    if (term) next.set('q', term);
+    if (c) next.set('cat', c);
+    const url = next.toString() ? `${window.location.pathname}?${next}` : window.location.pathname;
+    window.history.replaceState({}, '', url);
+  }
+
+  [q, cat, sort].forEach((el) => el?.addEventListener('input', apply));
+  [cat, sort].forEach((el) => el?.addEventListener('change', apply));
+  apply();
+</script>
+
+<style>
+  .search-panel { padding: 1.25rem; margin-bottom: 1rem; }
+  .filters { display: grid; grid-template-columns: 1fr 220px 200px; gap: 1rem; align-items: end; }
+  .field { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.88rem; font-weight: 600; color: var(--navy); }
+  .field input, .field select {
+    padding: 0.7rem 0.8rem; border: 1px solid var(--border); border-radius: 8px; font: inherit; font-weight: 400; color: var(--text); background: #fff;
+  }
+  .count { margin: 0 0 1rem; }
+  @media (max-width: 800px) { .filters { grid-template-columns: 1fr 1fr; } .field-grow { grid-column: span 2; } }
+  @media (max-width: 500px) { .filters { grid-template-columns: 1fr; } .field-grow { grid-column: span 1; } }
+</style>

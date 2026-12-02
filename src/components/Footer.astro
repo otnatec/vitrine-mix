@@ -1,0 +1,73 @@
+---
+import { categories, site } from '@/utils/data';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/">
+        <span class="brand-mark">VM</span>
+        <span class="brand-name">{site.name}</span>
+      </a>
+      <p>{site.description}</p>
+      <p class="disclosure">
+        <strong>Aviso:</strong> a Vitrine Mix participa de programas de afiliados. Podemos receber comissão por compras qualificadas realizadas através dos nossos links, sem custo adicional para você.
+      </p>
+    </div>
+
+    <div>
+      <h4>Categorias</h4>
+      <ul>
+        {categories.slice(0, 6).map((c) => <li><a href={`/categoria/${c.slug}/`}>{c.name}</a></li>)}
+      </ul>
+    </div>
+
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="/sobre/">Sobre</a></li>
+        <li><a href="/contato/">Contato</a></li>
+        <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
+        <li><a href="/aviso-de-afiliados/">Aviso de Afiliados</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Contato</h4>
+      <ul>
+        <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+        <li><a href={site.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href={site.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; {year} {site.name}. Todos os direitos reservados.</p>
+    <p>Os produtos são vendidos e entregues por terceiros no Mercado Livre. Preços e disponibilidade podem mudar.</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--navy); color: #d7e3f3; padding: 3rem 0 0; margin-top: 2rem; }
+  .footer-grid { display: grid; gap: 2rem; grid-template-columns: 1.4fr 1fr 1fr 1fr; }
+  .brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 800; color: #fff; margin-bottom: 0.75rem; }
+  .brand-mark {
+    width: 38px; height: 38px; border-radius: 10px; background: var(--yellow); color: var(--navy);
+    display: grid; place-items: center; font-size: 0.9rem; font-weight: 900;
+  }
+  .brand-name { font-size: 1.3rem; }
+  .footer-brand p { font-size: 0.92rem; margin: 0 0 0.75rem; color: #c5d5ea; }
+  .disclosure { font-size: 0.82rem !important; color: #b3c7de !important; background: rgba(255,255,255,.05); padding: 0.75rem; border-radius: 8px; }
+  h4 { color: #fff; font-size: 0.95rem; margin: 0 0 0.75rem; text-transform: uppercase; letter-spacing: .04em; }
+  ul { display: flex; flex-direction: column; gap: 0.4rem; }
+  a { color: #cddbeb; font-size: 0.9rem; }
+  a:hover { color: var(--yellow); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.12); margin-top: 2rem; padding: 1.25rem 0;
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+    font-size: 0.82rem; color: #a9bfd8;
+  }
+  .footer-bottom p { margin: 0; }
+  @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "eletronicos-tecnologia",
+    "name": "Eletrônicos e Tecnologia",
+    "description": "Gadgets, acessórios e dispositivos para o dia a dia digital."
+  },
+  {
+    "slug": "casa-decoracao",
+    "name": "Casa e Decoração",
+    "description": "Itens para deixar sua casa mais bonita, organizada e funcional."
+  },
+  {
+    "slug": "beleza-cuidados-pessoais",
+    "name": "Beleza e Cuidados Pessoais",
+    "description": "Produtos para autocuidado, bem-estar e rotina de beleza."
+  },
+  {
+    "slug": "moda-acessorios",
+    "name": "Moda e Acessórios",
+    "description": "Peças e acessórios para compor looks com estilo e praticidade."
+  },
+  {
+    "slug": "ferramentas",
+    "name": "Ferramentas",
+    "description": "Ferramentas e equipamentos para reparos, obras e projetos."
+  },
+  {
+    "slug": "pet-shop",
+    "name": "Pet Shop",
+    "description": "Produtos para o conforto, alimentação e cuidado dos seus pets."
+  },
+  {
+    "slug": "ofertas-oportunidades",
+    "name": "Ofertas e Oportunidades",
+    "description": "Seleção de achados e oportunidades com bom custo-benefício."
+  }
+]

@@ -1,0 +1,45 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import { getOfferProducts } from '@/utils/data';
+
+const offers = getOfferProducts().sort((a, b) => {
+  const da = a.priceOriginal ? (a.priceOriginal - a.priceCurrent) / a.priceOriginal : 0;
+  const db = b.priceOriginal ? (b.priceOriginal - b.priceCurrent) / b.priceOriginal : 0;
+  return db - da;
+});
+---
+<BaseLayout
+  title="Ofertas e Oportunidades"
+  description="Veja produtos com preço anterior informado e oportunidades selecionadas pela Vitrine Mix no Mercado Livre."
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Ofertas</span></nav>
+      <h1>Ofertas e Oportunidades</h1>
+      <p>Produtos com desconto calculado com base no preço anterior informado no cadastro. Confira os detalhes no Mercado Livre antes de finalizar a compra.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="notice">
+        <strong>Aviso:</strong> preços e disponibilidade mudam no Mercado Livre. A Vitrine Mix não vende diretamente os produtos; ao clicar, você será direcionado ao Mercado Livre por um link de afiliado.
+      </div>
+      {offers.length > 0 ? (
+        <div class="grid grid-products">
+          {offers.map((p) => <ProductCard product={p} />)}
+        </div>
+      ) : (
+        <div class="empty-state"><p>Nenhuma oferta cadastrada no momento.</p></div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .notice {
+    background: #fff9db; border: 1px solid #f0dfa0; color: #5c4a00;
+    padding: 1rem 1.25rem; border-radius: 10px; font-size: 0.9rem; margin-bottom: 1.5rem;
+  }
+</style>

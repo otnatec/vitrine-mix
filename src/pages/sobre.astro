@@ -1,0 +1,53 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/utils/data';
+---
+<BaseLayout
+  title="Sobre a Vitrine Mix"
+  description="Conheça a Vitrine Mix: uma vitrine multicategorias que ajuda você a descobrir produtos e ofertas no Mercado Livre com transparência."
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Início</a><span>/</span><span aria-current="page">Sobre</span></nav>
+      <h1>Sobre a {site.name}</h1>
+      <p>Uma vitrine digital criada para facilitar sua busca por produtos e oportunidades no Mercado Livre.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content">
+      <div class="card box">
+        <h2>Quem somos</h2>
+        <p>
+          A <strong>{site.name}</strong> é uma vitrine virtual multicategorias que reúne produtos de diferentes segmentos para ajudar você a encontrar opções com mais praticidade. Nosso objetivo é organizar achados, ofertas e itens úteis em um só lugar.
+        </p>
+        <p>
+          Não vendemos produtos diretamente. Ao clicar em "Confira no Mercado Livre", você é direcionado para a página do produto no Mercado Livre, onde a compra, pagamento, entrega e suporte são realizados pela plataforma e/ou vendedor.
+        </p>
+
+        <h2>Como funcionamos</h2>
+        <ul>
+          <li><strong>Curadoria:</strong> selecionamos produtos e organizamos por categorias.</li>
+          <li><strong>Transparência:</strong> informamos claramente quando um link é de afiliado.</li>
+          <li><strong>Praticidade:</strong> você compara e acessa a oferta no Mercado Livre.</li>
+        </ul>
+
+        <h2>Transparência com afiliados</h2>
+        <p>
+          Participamos de programas de afiliados. Isso significa que podemos receber uma comissão por compras qualificadas feitas através dos nossos links, sem custo adicional para você. Essa comissão ajuda a manter o site no ar.
+        </p>
+        <p><a href="/aviso-de-afiliados/">Leia nosso Aviso de Afiliados completo</a>.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .content { max-width: 820px; }
+  .box { padding: 2rem; }
+  .box h2 { margin-top: 1.5rem; font-size: 1.35rem; }
+  .box h2:first-child { margin-top: 0; }
+  .box p, .box li { color: #33465e; }
+  .box ul { list-style: disc; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 0.75rem; }
+  .box a { color: #1a4f8a; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+</style>
