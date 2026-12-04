@@ -49,10 +49,12 @@ const navIcons: Record<string, string> = {
 
     <form class="search-form" action="/busca/" method="get" role="search">
       <label class="sr-only" for="header-q">O que você está procurando?</label>
-      <input id="header-q" name="q" type="search" placeholder="O que você está procurando?" />
+      <input id="header-q" name="q" type="search" placeholder="O que você está procurando?" autocomplete="off"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-suggest" />
       <button type="submit" aria-label="Buscar">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       </button>
+      <div class="search-suggest" id="search-suggest" role="listbox" aria-label="Sugestões de produtos" hidden></div>
     </form>
 
     <div class="header-actions">
@@ -110,6 +112,49 @@ const navIcons: Record<string, string> = {
     if (window.innerWidth <= 980) { e.preventDefault(); drop?.classList.toggle('open'); }
   });
 
+  // Busca instantânea: sugestões com foto e preço enquanto a pessoa digita.
+  const form = document.querySelector<HTMLFormElement>('.search-form');
+  const input = document.getElementById('header-q') as HTMLInputElement | null;
+  const box = document.getElementById('search-suggest');
+  type Item = { n: string; u: string; i: string; p: number; c: string; s: number; k?: string };
+  let index: Item[] | null = null;
+  let loading: Promise<void> | null = null;
+  let sel = -1;
+  const norm = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const brl = (v: number) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  const esc = (t: string) => t.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch] as string));
+  const load = () => loading ??= fetch('/api/produtos.json').then((r) => r.json()).then((d: Item[]) => {
+    index = d.map((x) => ({ ...x, k: norm(`${x.n} ${x.c}`) }));
+  }).catch(() => { loading = null; });
+  const close = () => { if (!box || !input) return; box.hidden = true; input.setAttribute('aria-expanded', 'false'); sel = -1; };
+  const options = () => Array.from(box?.querySelectorAll<HTMLAnchorElement>('.sg-item') ?? []);
+  const mark = () => options().forEach((o, i) => o.setAttribute('aria-selected', i === sel ? 'true' : 'false'));
+  const render = () => {
+    if (!box || !input || !index) return;
+    const q = norm(input.value.trim());
+    if (q.length < 2) { close(); return; }
+    const terms = q.split(/\s+/);
+    const hits = index.filter((x) => terms.every((t) => x.k!.includes(t)))
+      .sort((a, b) => (Number(norm(b.n).startsWith(q)) - Number(norm(a.n).startsWith(q))) || b.s - a.s)
+      .slice(0, 6);
+    const all = `/busca/?q=${encodeURIComponent(input.value.trim())}`;
+    box.innerHTML = hits.length
+      ? hits.map((x, i) => `<a class="sg-item" role="option" id="sg-${i}" href="${x.u}"><img src="${esc(x.i)}" alt="" width="44" height="44" loading="lazy" /><span class="sg-txt"><span class="sg-name">${esc(x.n)}</span><span class="sg-cat">${esc(x.c)}</span></span><span class="sg-price">${brl(x.p)}</span></a>`).join('')
+        + `<a class="sg-all" href="${all}">Ver todos os resultados para "${esc(input.value.trim())}" →</a>`
+      : `<p class="sg-empty">Nenhum produto encontrado para "${esc(input.value.trim())}".</p><a class="sg-all" href="/ofertas/">Ver todas as ofertas →</a>`;
+    box.hidden = false; input.setAttribute('aria-expanded', 'true'); sel = -1;
+  };
+  input?.addEventListener('focus', load, { once: true });
+  input?.addEventListener('input', () => { if (index) render(); else load()?.then(render); });
+  input?.addEventListener('keydown', (e) => {
+    const opts = options();
+    if (box?.hidden || !opts.length) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); sel = (sel + 1) % opts.length; mark(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); sel = (sel - 1 + opts.length) % opts.length; mark(); }
+    else if (e.key === 'Enter' && sel >= 0) { e.preventDefault(); window.location.href = opts[sel].href; }
+    else if (e.key === 'Escape') { close(); }
+  });
+  document.addEventListener('click', (e) => { if (form && !form.contains(e.target as Node)) close(); });
 </script>
 
 <style>
@@ -148,7 +193,7 @@ const navIcons: Record<string, string> = {
   .brand-name { display: block; font-size: 2.15rem; font-weight: 900; line-height: 1; letter-spacing: -0.02em; color: #fff; }
   .brand-name span { color: var(--yellow); }
   .brand-slogan { display: block; font-size: 0.8rem; font-style: italic; font-weight: 600; color: #fff; margin-top: 0.2rem; }
-  .search-form { display: flex; max-width: 560px; width: 100%; margin: 0 auto; background: #fff; border-radius: 999px; padding: 4px; }
+  .search-form { position: relative; display: flex; max-width: 560px; width: 100%; margin: 0 auto; background: #fff; border-radius: 999px; padding: 4px; }
   .search-form input {
     flex: 1; min-width: 0; padding: 0.65rem 1.1rem; border: 0; border-radius: 999px; font: inherit; color: var(--text); background: transparent;
   }
@@ -156,6 +201,23 @@ const navIcons: Record<string, string> = {
   .search-form:focus-within { box-shadow: 0 0 0 3px rgba(255,196,0,.55); }
   .search-form button { background: var(--yellow); color: var(--navy); border: 0; padding: 0 1.4rem; border-radius: 999px; cursor: pointer; font-weight: 700; }
   .search-form button:hover { background: var(--yellow-2); }
+  .search-suggest {
+    position: absolute; left: 0; right: 0; top: calc(100% + 8px); z-index: 150; background: #fff; color: var(--text);
+    border-radius: 14px; box-shadow: 0 18px 40px rgba(6,26,56,.25); overflow: hidden; max-height: 70vh; overflow-y: auto;
+  }
+  .search-suggest :global(.sg-item) {
+    display: grid; grid-template-columns: 44px 1fr auto; gap: 0.7rem; align-items: center; padding: 0.55rem 0.9rem;
+    border-bottom: 1px solid #eef2f7; color: var(--navy);
+  }
+  .search-suggest :global(.sg-item:hover), .search-suggest :global(.sg-item[aria-selected='true']) { background: #fff8db; }
+  .search-suggest :global(.sg-item img) { width: 44px; height: 44px; object-fit: contain; border-radius: 6px; }
+  .search-suggest :global(.sg-txt) { display: flex; flex-direction: column; min-width: 0; }
+  .search-suggest :global(.sg-name) { font-weight: 600; font-size: 0.9rem; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .search-suggest :global(.sg-cat) { font-size: 0.75rem; color: var(--muted); }
+  .search-suggest :global(.sg-price) { font-weight: 800; font-size: 0.95rem; white-space: nowrap; }
+  .search-suggest :global(.sg-all) { display: block; padding: 0.7rem 0.9rem; font-weight: 700; color: var(--blue); font-size: 0.88rem; }
+  .search-suggest :global(.sg-all:hover) { background: #f3f7fd; }
+  .search-suggest :global(.sg-empty) { margin: 0; padding: 0.8rem 0.9rem 0.2rem; color: var(--muted); font-size: 0.9rem; }
   .header-actions { display: flex; gap: 0.35rem; align-items: center; }
   .action-link {
     display: flex; flex-direction: column; align-items: center; gap: 0.2rem; padding: 0.4rem 0.55rem; color: #fff;
