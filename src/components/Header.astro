@@ -2,6 +2,16 @@
 import { categories, site } from '@/utils/data';
 const path = Astro.url.pathname;
 const navCats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
+const shortName = (n: string) => n.replace(' e Tecnologia','').replace(' e Cuidados Pessoais','').replace(' e Acessórios','');
+// Ícones (traço) para cada categoria do menu
+const navIcons: Record<string, string> = {
+  'eletronicos-tecnologia': '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/>',
+  'casa-decoracao': '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+  'beleza-cuidados-pessoais': '<rect x="5" y="9" width="6" height="12" rx="1.5"/><path d="M7 9V6h2v3"/><rect x="13" y="11" width="6" height="10" rx="1.5"/><path d="M15 11V7h2v4"/>',
+  'moda-acessorios': '<path d="M8 3l-5 3 2 5 3-1v11h8V10l3 1 2-5-5-3a4 4 0 01-8 0z"/>',
+  'ferramentas': '<path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/>',
+  'pet-shop': '<circle cx="6" cy="10" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="18" cy="10" r="2"/><path d="M8 17c0-3 2-5 4-5s4 2 4 5a2.5 2.5 0 01-4 2 2.5 2.5 0 01-4-2z"/>'
+};
 ---
 <div class="topbar">
   <div class="container topbar-inner">
@@ -62,10 +72,18 @@ const navCats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
           {categories.map((c) => <a href={`/categoria/${c.slug}/`}>{c.name}</a>)}
         </div>
       </div>
-      {navCats.map((c) => (
-        <a href={`/categoria/${c.slug}/`} class:list={['nav-link', { active: path.includes(`/categoria/${c.slug}`) }]}>{c.name.replace(' e Tecnologia','').replace(' e Decoração','').replace(' e Cuidados Pessoais','').replace(' e Acessórios','')}</a>
-      ))}
-      <a href="/ofertas/" class:list={['nav-link', 'nav-offers', { active: path === '/ofertas/' }]}>Ofertas</a>
+      <div class="nav-cats">
+        {navCats.map((c) => (
+          <a href={`/categoria/${c.slug}/`} class:list={['nav-link', { active: path.includes(`/categoria/${c.slug}`) }]}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={navIcons[c.slug] ?? ''}></svg>
+            {shortName(c.name)}
+          </a>
+        ))}
+      </div>
+      <a href="/ofertas/" class:list={['nav-link', 'nav-offers', { active: path === '/ofertas/' }]}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M3 11h18M12 7v14M12 7c-2-4-6-4-6-1.5S10 7 12 7zm0 0c2-4 6-4 6-1.5S14 7 12 7z"/></svg>
+        Ofertas
+      </a>
     </div>
   </nav>
 </header>
@@ -121,20 +139,23 @@ const navCats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
 
 <style>
   .topbar { background: #04142b; color: #fff; font-size: 0.76rem; border-bottom: 1px solid rgba(255,255,255,.08); }
-  .topbar-inner { display: flex; justify-content: center; gap: 2rem; padding: 0.45rem 0; flex-wrap: wrap; }
+  .topbar-inner { display: flex; justify-content: space-between; gap: 2rem; padding: 0.45rem 0; flex-wrap: wrap; }
   .topbar-item { display: flex; align-items: center; gap: 0.4rem; white-space: nowrap; }
   .topbar-item svg { color: var(--yellow); flex-shrink: 0; }
   .site-header { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 20px rgba(0,0,0,.2); }
   .header-main { display: grid; grid-template-columns: auto 1fr auto; gap: 1.25rem; align-items: center; padding: 0.9rem 0; }
   .brand { display: inline-flex; align-items: center; gap: 0.6rem; }
-  .brand-name { display: block; font-size: 1.7rem; font-weight: 800; line-height: 1; letter-spacing: -0.02em; color: #fff; }
+  .brand-icon svg { width: 56px; height: 56px; }
+  .brand-name { display: block; font-size: 2.15rem; font-weight: 900; line-height: 1; letter-spacing: -0.02em; color: #fff; }
   .brand-name span { color: var(--yellow); }
-  .brand-slogan { display: block; font-size: 0.72rem; color: #c5d5ea; margin-top: 0.15rem; }
-  .search-form { display: flex; max-width: 680px; width: 100%; margin: 0 auto; }
+  .brand-slogan { display: block; font-size: 0.8rem; font-style: italic; font-weight: 600; color: #fff; margin-top: 0.2rem; }
+  .search-form { display: flex; max-width: 560px; width: 100%; margin: 0 auto; background: #fff; border-radius: 999px; padding: 4px; }
   .search-form input {
-    flex: 1; min-width: 0; padding: 0.85rem 1.1rem; border: 0; border-radius: 10px 0 0 10px; font: inherit; color: var(--text);
+    flex: 1; min-width: 0; padding: 0.65rem 1.1rem; border: 0; border-radius: 999px; font: inherit; color: var(--text); background: transparent;
   }
-  .search-form button { background: var(--yellow); color: var(--navy); border: 0; padding: 0 1.2rem; border-radius: 0 10px 10px 0; cursor: pointer; font-weight: 700; }
+  .search-form input:focus-visible { outline: none; }
+  .search-form:focus-within { box-shadow: 0 0 0 3px rgba(255,196,0,.55); }
+  .search-form button { background: var(--yellow); color: var(--navy); border: 0; padding: 0 1.4rem; border-radius: 999px; cursor: pointer; font-weight: 700; }
   .search-form button:hover { background: var(--yellow-2); }
   .header-actions { display: flex; gap: 0.35rem; align-items: center; }
   .action-link {
@@ -149,13 +170,20 @@ const navCats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
 
   .main-nav { border-top: 1px solid rgba(255,255,255,.1); background: rgba(0,0,0,.08); }
   .nav-inner { display: flex; align-items: stretch; gap: 0; }
+  .nav-cats { display: flex; flex: 1; justify-content: space-evenly; }
   .nav-link {
-    display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.85rem 0.9rem; font-size: 0.84rem; font-weight: 600;
+    display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.85rem 0.8rem; font-size: 0.88rem; font-weight: 600;
     color: #fff; white-space: nowrap; border: 0; background: transparent; cursor: pointer;
   }
+  .drop-trigger { font-weight: 800; font-size: 0.95rem; }
   .nav-link:hover, .nav-link.active { color: var(--yellow); }
   .nav-link svg { color: var(--yellow); flex-shrink: 0; }
-  .nav-offers { background: var(--yellow); color: var(--navy) !important; margin: 0.35rem 0 0.35rem auto; border-radius: 8px; padding: 0.5rem 1rem; font-weight: 800; }
+  .nav-offers {
+    background: var(--yellow); color: var(--navy) !important; font-weight: 800; font-size: 0.95rem; padding: 0.85rem 1.8rem 0.85rem 2.2rem;
+    clip-path: polygon(14px 0, 100% 0, 100% 100%, 0 100%); margin-right: calc((100vw - min(100vw - 2rem, var(--max))) / -2);
+    padding-right: calc((100vw - min(100vw - 2rem, var(--max))) / 2 + 1.2rem);
+  }
+  .nav-offers svg { color: var(--navy); }
   .nav-offers:hover { background: var(--yellow-2); }
   .nav-drop { position: relative; }
   .caret { font-size: 0.7rem; color: var(--yellow); }
@@ -191,7 +219,8 @@ const navCats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
     .main-nav.open { display: block; }
     .nav-inner { flex-direction: column; padding: 0.5rem 0 1rem; }
     .nav-link { padding: 0.8rem 0; width: 100%; justify-content: flex-start; }
-    .nav-offers { margin: 0.5rem 0 0; width: 100%; justify-content: center; }
+    .nav-cats { flex-direction: column; }
+    .nav-offers { margin: 0.5rem 0 0; width: 100%; justify-content: center; padding: 0.8rem 1rem; clip-path: none; border-radius: 10px; }
     .drop-menu { position: static; display: none; box-shadow: none; min-width: 0; background: rgba(255,255,255,.04); padding: 0.25rem 0; }
     .nav-drop.open .drop-menu { display: block; }
     .drop-menu a { color: #dbe8f7; padding: 0.6rem 0.75rem; }
@@ -199,8 +228,9 @@ const navCats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
   }
   @media (max-width: 560px) {
     .topbar-inner { gap: 0.5rem 1rem; font-size: 0.68rem; }
-    .brand-name { font-size: 1.45rem; }
-    .brand-slogan { font-size: 0.64rem; }
-    .brand-icon svg { width: 36px; height: 36px; }
+    .brand { gap: 0.4rem; }
+    .brand-name { font-size: 1.4rem; white-space: nowrap; }
+    .brand-slogan { font-size: 0.62rem; white-space: nowrap; }
+    .brand-icon svg { width: 38px; height: 38px; }
   }
 </style>
