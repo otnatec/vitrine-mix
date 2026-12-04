@@ -1,7 +1,8 @@
-﻿---
+---
 import SeoHead from '@/components/SeoHead.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
+import BottomNav from '@/components/BottomNav.astro';
 import '@/styles/global.css';
 import { site } from '@/utils/data';
 
@@ -50,6 +51,7 @@ const extra = !props.jsonLd ? [] : Array.isArray(props.jsonLd) ? props.jsonLd : 
       <slot />
     </main>
     <Footer />
+    <BottomNav />
   </body>
 </html>
 

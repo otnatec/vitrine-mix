@@ -1,0 +1,112 @@
+---
+import ProductCard from '@/components/ProductCard.astro';
+import type { Product } from '@/utils/types';
+
+interface Props {
+  title?: string;
+  icon?: string;
+  href?: string;
+  linkText?: string;
+  products: Product[];
+  id?: string;
+  tint?: boolean;
+}
+const { title, icon, href, linkText = 'Ver todos', products, id, tint = false } = Astro.props;
+---
+{products.length > 0 && (
+  <section class:list={['carousel-section', { tint }]} id={id}>
+    <div class="container">
+      {title && (
+        <div class="carousel-head">
+          <h2>{icon && <span aria-hidden="true">{icon} </span>}{title}</h2>
+          <div class="carousel-tools">
+            {href && (
+              <a class="link-all" href={href}>{linkText}
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            )}
+          </div>
+        </div>
+      )}
+      <div class="carousel" data-carousel>
+        <button class="car-arrow prev" type="button" aria-label="Produtos anteriores" data-dir="-1">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="car-track" tabindex="0" aria-label={title ? `Carrossel: ${title}` : 'Carrossel de produtos'}>
+          {products.map((p) => <div class="car-item"><ProductCard product={p} /></div>)}
+        </div>
+        <button class="car-arrow next" type="button" aria-label="Próximos produtos" data-dir="1">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+)}
+
+<script>
+  const setup = (root: Element) => {
+    if (root.hasAttribute('data-ready')) return;
+    root.setAttribute('data-ready', '1');
+    const track = root.querySelector<HTMLElement>('.car-track');
+    const prev = root.querySelector<HTMLButtonElement>('.prev');
+    const next = root.querySelector<HTMLButtonElement>('.next');
+    if (!track || !prev || !next) return;
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth - 2;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max;
+      root.classList.toggle('no-scroll', max <= 0);
+    };
+    [prev, next].forEach((b) => b.addEventListener('click', () => {
+      const dir = Number(b.dataset.dir);
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      track.scrollBy({ left: dir * track.clientWidth * 0.9, behavior: reduce ? 'auto' : 'smooth' });
+    }));
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  };
+  document.querySelectorAll('[data-carousel]').forEach(setup);
+  window.addEventListener('vitrini:carousel-refresh', () =>
+    document.querySelectorAll('[data-carousel]').forEach((r) => r.querySelector('.car-track')?.dispatchEvent(new Event('scroll')))
+  );
+</script>
+
+<style>
+  .carousel-section { padding: 1.6rem 0; }
+  .carousel-section.tint { background: linear-gradient(180deg, #e9eff9 0%, var(--bg) 100%); }
+  .carousel-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem; }
+  .carousel-head h2 { margin: 0; font-size: clamp(1.3rem, 2.3vw, 1.75rem); }
+  .link-all { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 700; color: var(--blue); white-space: nowrap; }
+  .link-all:hover { color: var(--navy); }
+
+  .carousel { position: relative; }
+  .car-track {
+    --gap: 1rem;
+    display: flex; gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+    padding: 0.25rem 0.1rem 0.9rem; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .car-track::-webkit-scrollbar { display: none; }
+  .car-track:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; border-radius: 8px; }
+  .car-item { flex: 0 0 calc((100% - 3 * var(--gap)) / 4); scroll-snap-align: start; display: flex; }
+  .car-item > :global(*) { width: 100%; }
+  .car-arrow {
+    position: absolute; top: 38%; transform: translateY(-50%); z-index: 4; width: 44px; height: 44px; border-radius: 50%;
+    border: 0; background: #fff; color: var(--navy); display: grid; place-items: center; cursor: pointer;
+    box-shadow: 0 6px 18px rgba(6,26,56,.18); transition: opacity .2s, transform .2s, background .2s;
+  }
+  .car-arrow:hover:not(:disabled) { background: var(--yellow); }
+  .car-arrow:disabled { opacity: 0; pointer-events: none; }
+  .prev { left: -20px; }
+  .next { right: -20px; }
+  .no-scroll .car-arrow { display: none; }
+
+  @media (max-width: 1100px) { .car-item { flex-basis: calc((100% - 2 * var(--gap)) / 3); } }
+  @media (max-width: 1320px) { .prev { left: -8px; } .next { right: -8px; } }
+  @media (max-width: 800px) {
+    .car-track { --gap: 0.7rem; }
+    .car-item { flex-basis: 46%; }
+    .car-arrow { display: none; }
+  }
+  @media (max-width: 520px) { .car-item { flex-basis: 62%; } }
+</style>

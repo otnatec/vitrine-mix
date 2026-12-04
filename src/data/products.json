@@ -10,7 +10,10 @@
     "priceOriginal": 399.9,
     "affiliateLink": "https://meli.la/1BhxfBD",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB5619970196",
@@ -23,7 +26,10 @@
     "priceOriginal": 49.9,
     "affiliateLink": "https://meli.la/1VnCzRB",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 50000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB7825986356",
@@ -36,7 +42,10 @@
     "priceOriginal": 2099,
     "affiliateLink": "https://meli.la/1oG5buW",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4603236437",
@@ -49,7 +58,10 @@
     "priceOriginal": 105,
     "affiliateLink": "https://meli.la/1eYABWS",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 5000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4422182615",
@@ -62,7 +74,10 @@
     "priceOriginal": 419.9,
     "affiliateLink": "https://meli.la/2dwLfJf",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.5,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB7143036282",
@@ -75,7 +90,10 @@
     "priceOriginal": 299,
     "affiliateLink": "https://meli.la/1yZh6YT",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.7,
+    "sold": 100000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB5249237701",
@@ -88,7 +106,10 @@
     "priceOriginal": 199.8,
     "affiliateLink": "https://meli.la/23tXVET",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4811201283",
@@ -101,7 +122,10 @@
     "priceOriginal": 99.99,
     "affiliateLink": "https://meli.la/1hqJg7C",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 1000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB7773414556",
@@ -114,7 +138,10 @@
     "priceOriginal": 49.9,
     "affiliateLink": "https://meli.la/295bBLP",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 1000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB6984118852",
@@ -127,7 +154,10 @@
     "priceOriginal": 498.89,
     "affiliateLink": "https://meli.la/1U9Zjqx",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.9,
+    "sold": 5000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB7069530788",
@@ -140,7 +170,10 @@
     "priceOriginal": 129.99,
     "affiliateLink": "https://meli.la/12ABj1f",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB2779401126",
@@ -153,7 +186,10 @@
     "priceOriginal": 134.9,
     "affiliateLink": "https://meli.la/2NGiTVn",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.9,
+    "sold": 250000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB7141848420",
@@ -166,7 +202,10 @@
     "priceOriginal": 63.99,
     "affiliateLink": "https://meli.la/19NaYU6",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB7167741766",
@@ -179,7 +218,10 @@
     "priceOriginal": 75,
     "affiliateLink": "https://meli.la/2mxpdLc",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 5000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB6690170030",
@@ -192,7 +234,10 @@
     "priceOriginal": 78.89,
     "affiliateLink": "https://meli.la/2zXDvHL",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4803671038",
@@ -205,7 +250,10 @@
     "priceOriginal": 139.9,
     "affiliateLink": "https://meli.la/29woCPi",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 100000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB6572893918",
@@ -218,7 +266,10 @@
     "priceOriginal": 189.9,
     "affiliateLink": "https://meli.la/2gpV1Th",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 5000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB6549786496",
@@ -231,7 +282,10 @@
     "priceOriginal": 109.9,
     "affiliateLink": "https://meli.la/1WRjasp",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB6611777342",
@@ -244,7 +298,10 @@
     "priceOriginal": 74.99,
     "affiliateLink": "https://meli.la/2mka4YL",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB6161539652",
@@ -257,7 +314,10 @@
     "priceOriginal": 59.9,
     "affiliateLink": "https://meli.la/2bPnN7U",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4765885091",
@@ -270,7 +330,10 @@
     "priceOriginal": 451.6,
     "affiliateLink": "https://meli.la/1RXQFr6",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 5000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB5829996294",
@@ -283,7 +346,10 @@
     "priceOriginal": 387.97,
     "affiliateLink": "https://meli.la/1r1ryyZ",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.7,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB3608156951",
@@ -296,7 +362,10 @@
     "priceOriginal": 528,
     "affiliateLink": "https://meli.la/2Pkz9EV",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.8,
+    "sold": 50000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4852899399",
@@ -309,7 +378,10 @@
     "priceOriginal": 169.9,
     "affiliateLink": "https://meli.la/1gjDxXH",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 5000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4779384361",
@@ -322,7 +394,10 @@
     "priceOriginal": 49.9,
     "affiliateLink": "https://meli.la/1ezvk9d",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB6851434528",
@@ -335,7 +410,10 @@
     "priceOriginal": 51.99,
     "affiliateLink": "https://meli.la/24dg2sz",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB5271448253",
@@ -348,7 +426,10 @@
     "priceOriginal": 33.9,
     "affiliateLink": "https://meli.la/2Snykrb",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 5000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4561598525",
@@ -361,7 +442,10 @@
     "priceOriginal": 49.9,
     "affiliateLink": "https://meli.la/2b1wUsV",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4970343919",
@@ -374,7 +458,10 @@
     "priceOriginal": 79.9,
     "affiliateLink": "https://meli.la/2cb5BMv",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4548344139",
@@ -387,7 +474,10 @@
     "priceOriginal": 121.9,
     "affiliateLink": "https://meli.la/1BbEwhi",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB5359270804",
@@ -400,7 +490,10 @@
     "priceOriginal": 69,
     "affiliateLink": "https://meli.la/1fgsZAS",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 1000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4433483394",
@@ -413,7 +506,10 @@
     "priceOriginal": 2833,
     "affiliateLink": "https://meli.la/2UgFxwC",
     "active": true,
-    "featured": true
+    "featured": true,
+    "rating": 4.9,
+    "sold": 50000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4061169889",
@@ -426,7 +522,10 @@
     "priceOriginal": 549.9,
     "affiliateLink": "https://meli.la/26M5vkf",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 100,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4570835531",
@@ -439,7 +538,10 @@
     "priceOriginal": 142.97,
     "affiliateLink": "https://meli.la/1JrwyxD",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 10000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4462175099",
@@ -452,7 +554,10 @@
     "priceOriginal": 360.93,
     "affiliateLink": "https://meli.la/1oinDRi",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 100,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4080564733",
@@ -465,7 +570,10 @@
     "priceOriginal": 1199,
     "affiliateLink": "https://meli.la/2M2xAKW",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.5,
+    "sold": 1000,
+    "checkedAt": "2026-12-03"
   },
   {
     "id": "MLB4580386889",
@@ -478,7 +586,10 @@
     "priceOriginal": 2199,
     "affiliateLink": "https://meli.la/26qD4gq",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6976944148",
@@ -491,7 +602,10 @@
     "priceOriginal": 120,
     "affiliateLink": "https://meli.la/2k4U3Mf",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4957853165",
@@ -504,7 +618,10 @@
     "priceOriginal": 1499,
     "affiliateLink": "https://meli.la/31eFFFs",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 250000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7685286148",
@@ -517,7 +634,10 @@
     "priceOriginal": 1039,
     "affiliateLink": "https://meli.la/13EaAoS",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4587377807",
@@ -530,7 +650,10 @@
     "priceOriginal": 149,
     "affiliateLink": "https://meli.la/1tEU4Tp",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 100000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7565419828",
@@ -543,7 +666,10 @@
     "priceOriginal": 3099,
     "affiliateLink": "https://meli.la/2sHBp3P",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5980818460",
@@ -556,7 +682,10 @@
     "priceOriginal": 429.89,
     "affiliateLink": "https://meli.la/1niT3Ht",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4803444412",
@@ -569,7 +698,10 @@
     "priceOriginal": 699.9,
     "affiliateLink": "https://meli.la/21LWLwY",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5483770483",
@@ -582,7 +714,10 @@
     "priceOriginal": 456,
     "affiliateLink": "https://meli.la/1tabDCc",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB3820246975",
@@ -595,7 +730,10 @@
     "priceOriginal": 99.9,
     "affiliateLink": "https://meli.la/1kBzsHU",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 50000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB3562700313",
@@ -608,7 +746,10 @@
     "priceOriginal": 799,
     "affiliateLink": "https://meli.la/22pjg56",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5090897391",
@@ -621,7 +762,10 @@
     "priceOriginal": 99.99,
     "affiliateLink": "https://meli.la/1oUa1gg",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB8051148580",
@@ -634,7 +778,10 @@
     "priceOriginal": 420,
     "affiliateLink": "https://meli.la/1Z5ZXjh",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6194621110",
@@ -647,7 +794,10 @@
     "priceOriginal": 323.89,
     "affiliateLink": "https://meli.la/1V3mzLv",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5906056528",
@@ -660,7 +810,10 @@
     "priceOriginal": 129.9,
     "affiliateLink": "https://meli.la/2849Tjq",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7191399554",
@@ -673,7 +826,10 @@
     "priceOriginal": 199.99,
     "affiliateLink": "https://meli.la/2wrXswk",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5213949270",
@@ -686,7 +842,10 @@
     "priceOriginal": null,
     "affiliateLink": "https://meli.la/1WoHCxi",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB3964951291",
@@ -699,7 +858,10 @@
     "priceOriginal": 81.9,
     "affiliateLink": "https://meli.la/2JX15QT",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7996287590",
@@ -712,7 +874,10 @@
     "priceOriginal": null,
     "affiliateLink": "https://meli.la/2ahCufN",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5578757137",
@@ -725,7 +890,10 @@
     "priceOriginal": 229,
     "affiliateLink": "https://meli.la/2FgvyoA",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6415235420",
@@ -738,7 +906,10 @@
     "priceOriginal": 99.99,
     "affiliateLink": "https://meli.la/1verGpo",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4654906105",
@@ -751,7 +922,10 @@
     "priceOriginal": 279.9,
     "affiliateLink": "https://meli.la/2NBEqmP",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7479153280",
@@ -764,7 +938,10 @@
     "priceOriginal": 189.9,
     "affiliateLink": "https://meli.la/2EnADt1",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB2765715868",
@@ -777,7 +954,10 @@
     "priceOriginal": 599,
     "affiliateLink": "https://meli.la/1WX8yE4",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5252165310",
@@ -790,7 +970,10 @@
     "priceOriginal": 269.9,
     "affiliateLink": "https://meli.la/2FxD9C6",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6474811228",
@@ -803,7 +986,10 @@
     "priceOriginal": 79.9,
     "affiliateLink": "https://meli.la/2MRiSLM",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4043205165",
@@ -816,7 +1002,10 @@
     "priceOriginal": 459,
     "affiliateLink": "https://meli.la/1cW43iu",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 50000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5026981932",
@@ -829,7 +1018,10 @@
     "priceOriginal": 309.9,
     "affiliateLink": "https://meli.la/1ZVfRut",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7723747770",
@@ -842,7 +1034,10 @@
     "priceOriginal": 29.99,
     "affiliateLink": "https://meli.la/2ZZdESv",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 250000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4254251067",
@@ -855,7 +1050,10 @@
     "priceOriginal": 28.11,
     "affiliateLink": "https://meli.la/1ekWN5T",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4786967488",
@@ -868,7 +1066,10 @@
     "priceOriginal": 249.9,
     "affiliateLink": "https://meli.la/1xg4h5R",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6147783144",
@@ -881,7 +1082,10 @@
     "priceOriginal": 49.87,
     "affiliateLink": "https://meli.la/2SLCndy",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5180236943",
@@ -894,7 +1098,10 @@
     "priceOriginal": 89.9,
     "affiliateLink": "https://meli.la/1qPiXxu",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7651222848",
@@ -907,7 +1114,10 @@
     "priceOriginal": 49.99,
     "affiliateLink": "https://meli.la/1Upzmnd",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4386829535",
@@ -920,7 +1130,10 @@
     "priceOriginal": 78.9,
     "affiliateLink": "https://meli.la/1znxNwR",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 5.0,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5160058362",
@@ -933,7 +1146,10 @@
     "priceOriginal": 63.9,
     "affiliateLink": "https://meli.la/2AEGV9c",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5309383402",
@@ -946,7 +1162,10 @@
     "priceOriginal": 74.85,
     "affiliateLink": "https://meli.la/2hg3DN6",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB2068541630",
@@ -959,7 +1178,10 @@
     "priceOriginal": null,
     "affiliateLink": "https://meli.la/1yYhNx9",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4002847499",
@@ -972,7 +1194,10 @@
     "priceOriginal": 2863,
     "affiliateLink": "https://meli.la/2Xp9VRc",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5101792381",
@@ -985,7 +1210,10 @@
     "priceOriginal": 119.9,
     "affiliateLink": "https://meli.la/2ZVjMzY",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7991820058",
@@ -998,7 +1226,10 @@
     "priceOriginal": 399,
     "affiliateLink": "https://meli.la/1Pb32w4",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4640550769",
@@ -1011,7 +1242,10 @@
     "priceOriginal": 2138,
     "affiliateLink": "https://meli.la/1NV2nNX",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB3534874263",
@@ -1024,7 +1258,10 @@
     "priceOriginal": 905.87,
     "affiliateLink": "https://meli.la/2NdGqSi",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.6,
+    "sold": 50000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5440891466",
@@ -1037,7 +1274,10 @@
     "priceOriginal": 34.82,
     "affiliateLink": "https://meli.la/1ifLfsK",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB3692355682",
@@ -1050,7 +1290,10 @@
     "priceOriginal": 1720,
     "affiliateLink": "https://meli.la/2ETZFK2",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7337553420",
@@ -1063,7 +1306,10 @@
     "priceOriginal": 40,
     "affiliateLink": "https://meli.la/2gUb1ya",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5087153391",
@@ -1076,7 +1322,10 @@
     "priceOriginal": 58.99,
     "affiliateLink": "https://meli.la/3142akH",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 5.0,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB8083252438",
@@ -1089,7 +1338,10 @@
     "priceOriginal": 199.8,
     "affiliateLink": "https://meli.la/1WXKkWP",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7277411550",
@@ -1102,7 +1354,10 @@
     "priceOriginal": 259.9,
     "affiliateLink": "https://meli.la/1wopPiX",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 50000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB3721919431",
@@ -1115,7 +1370,10 @@
     "priceOriginal": 59.9,
     "affiliateLink": "https://meli.la/1F4Wjiy",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4483004175",
@@ -1128,7 +1386,10 @@
     "priceOriginal": 119.9,
     "affiliateLink": "https://meli.la/27HZwk8",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6865081868",
@@ -1141,7 +1402,10 @@
     "priceOriginal": 189.9,
     "affiliateLink": "https://meli.la/1Ew2e96",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4552631927",
@@ -1154,7 +1418,10 @@
     "priceOriginal": 38.9,
     "affiliateLink": "https://meli.la/1Eh9YjB",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4295188001",
@@ -1167,7 +1434,10 @@
     "priceOriginal": 149,
     "affiliateLink": "https://meli.la/2EcZuzq",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6542320288",
@@ -1180,7 +1450,10 @@
     "priceOriginal": 139.99,
     "affiliateLink": "https://meli.la/2gKFNry",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6865311404",
@@ -1193,7 +1466,10 @@
     "priceOriginal": 127,
     "affiliateLink": "https://meli.la/2bJoLwP",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6184147314",
@@ -1206,7 +1482,10 @@
     "priceOriginal": 179.99,
     "affiliateLink": "https://meli.la/1pTghLa",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7730249024",
@@ -1219,7 +1498,10 @@
     "priceOriginal": 99.99,
     "affiliateLink": "https://meli.la/1MjKdcA",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7920602458",
@@ -1232,7 +1514,10 @@
     "priceOriginal": 159,
     "affiliateLink": "https://meli.la/29zgT5W",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.3,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5504706103",
@@ -1245,7 +1530,10 @@
     "priceOriginal": 158,
     "affiliateLink": "https://meli.la/1czwmqL",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.5,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4784104521",
@@ -1258,7 +1546,10 @@
     "priceOriginal": 149.99,
     "affiliateLink": "https://meli.la/2A2zVdk",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.4,
+    "sold": 5000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5446552831",
@@ -1271,7 +1562,10 @@
     "priceOriginal": 188,
     "affiliateLink": "https://meli.la/2P1Euse",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.2,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5629076773",
@@ -1284,7 +1578,10 @@
     "priceOriginal": null,
     "affiliateLink": "https://meli.la/2CHABVB",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.3,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB3966896837",
@@ -1297,7 +1594,10 @@
     "priceOriginal": 199,
     "affiliateLink": "https://meli.la/2bjNWY6",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB4573285341",
@@ -1310,7 +1610,10 @@
     "priceOriginal": null,
     "affiliateLink": "https://meli.la/16g57XS",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5782979888",
@@ -1323,7 +1626,10 @@
     "priceOriginal": 4490,
     "affiliateLink": "https://meli.la/25zaorS",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 500,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB6556575264",
@@ -1336,7 +1642,10 @@
     "priceOriginal": 499.9,
     "affiliateLink": "https://meli.la/2e54siK",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.9,
+    "sold": 100000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7804684282",
@@ -1349,7 +1658,10 @@
     "priceOriginal": 459.2,
     "affiliateLink": "https://meli.la/118RLz3",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.8,
+    "sold": 50000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5811879470",
@@ -1362,7 +1674,10 @@
     "priceOriginal": 114.9,
     "affiliateLink": "https://meli.la/2KF4CW2",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 250000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB5622892279",
@@ -1375,7 +1690,10 @@
     "priceOriginal": 78.9,
     "affiliateLink": "https://meli.la/2wsVKs9",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 5.0,
+    "sold": 1000,
+    "checkedAt": "2026-12-04"
   },
   {
     "id": "MLB7859882156",
@@ -1388,6 +1706,9 @@
     "priceOriginal": 899.9,
     "affiliateLink": "https://meli.la/2BMb7au",
     "active": true,
-    "featured": false
+    "featured": false,
+    "rating": 4.7,
+    "sold": 10000,
+    "checkedAt": "2026-12-04"
   }
 ]

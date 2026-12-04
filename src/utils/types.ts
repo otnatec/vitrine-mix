@@ -18,4 +18,7 @@ export interface Product {
   affiliateLink: string;
   active: boolean;
   featured: boolean;
+  rating?: number;
+  sold?: number;
+  checkedAt?: string;
 }

@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProductCard from '@/components/ProductCard.astro';
-import { allProducts, getCategoryBySlug, getProductsByCategory, formatBRL, discountPercent, site } from '@/utils/data';
+import { allProducts, getCategoryBySlug, getProductsByCategory, formatBRL, discountPercent, site, formatSold, formatCheckedAt } from '@/utils/data';
 
 export function getStaticPaths() {
   return allProducts.map((p) => ({ params: { slug: p.slug }, props: { product: p } }));
@@ -11,6 +11,8 @@ const { product } = Astro.props;
 const category = getCategoryBySlug(product.category);
 const discount = discountPercent(product.priceCurrent, product.priceOriginal);
 const related = getProductsByCategory(product.category).filter((p) => p.id !== product.id).slice(0, 4);
+const sold = formatSold(product.sold);
+const checked = formatCheckedAt(product.checkedAt);
 const canonical = `${site.url}/produto/${product.slug}/`;
 
 const breadcrumbLd = {
@@ -56,6 +58,9 @@ const productLd = {
 
       <div class="info">
         {category && <a class="badge badge-cat" href={`/categoria/${category.slug}/`}>{category.name}</a>}
+        {product.rating && (
+          <p class="rating-line"><span class="stars-txt">★</span> <strong>{product.rating.toFixed(1).replace('.', ',')}</strong>{sold && <> · {sold} no Mercado Livre</>}</p>
+        )}
         <p class="desc">{product.description}</p>
 
         <div class="price-box">
@@ -66,7 +71,7 @@ const productLd = {
             )}
           </div>
           {discount && <p class="save">Economia de {discount}% em relação ao preço anterior informado.</p>}
-          <p class="price-note">Preço exibido como referência. Confira preço e disponibilidade atual no Mercado Livre.</p>
+          <p class="price-note">{checked ? `Preço verificado em ${checked}. ` : ''}Preço exibido como referência. Confira preço e disponibilidade atual no Mercado Livre.</p>
         </div>
 
         <a class="btn btn-primary cta" href={product.affiliateLink} target="_blank" rel="sponsored nofollow noopener">
@@ -118,6 +123,9 @@ const productLd = {
 </script>
 
 <style>
+  .rating-line { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.95rem; }
+  .rating-line strong { color: var(--navy); }
+  .stars-txt { color: #f5a623; }
   .product-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
   .gallery { position: relative; background: #fff; }
   .gallery img { width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; }

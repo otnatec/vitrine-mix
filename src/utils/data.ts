@@ -29,6 +29,41 @@ export function getProductBySlug(slug: string): Product | undefined {
   return allProducts.find((p) => p.slug === slug);
 }
 
+export function getTopSold(category?: string, n = 12): Product[] {
+  return allProducts
+    .filter((p) => !category || p.category === category)
+    .slice()
+    .sort((a, b) => (b.sold ?? 0) - (a.sold ?? 0) || (b.rating ?? 0) - (a.rating ?? 0))
+    .slice(0, n);
+}
+
+export function getByMaxPrice(max: number, min = 0, n = 12): Product[] {
+  return allProducts
+    .filter((p) => p.priceCurrent <= max && p.priceCurrent > min)
+    .slice()
+    .sort((a, b) => (b.sold ?? 0) - (a.sold ?? 0))
+    .slice(0, n);
+}
+
+export function getBiggestDiscounts(n = 12): Product[] {
+  return getOfferProducts()
+    .slice()
+    .sort((a, b) => (discountPercent(b.priceCurrent, b.priceOriginal) ?? 0) - (discountPercent(a.priceCurrent, a.priceOriginal) ?? 0))
+    .slice(0, n);
+}
+
+export function formatSold(n?: number): string | null {
+  if (!n) return null;
+  if (n >= 1000) return `+${Math.round(n / 1000)} mil vendidos`;
+  return `+${n} vendidos`;
+}
+
+export function formatCheckedAt(iso?: string): string | null {
+  if (!iso) return null;
+  const [, m, d] = iso.split('-');
+  return `${d}/${m}`;
+}
+
 export function formatBRL(value: number): string {
   return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 }
