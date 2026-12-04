@@ -1,0 +1,105 @@
+---
+// Efeitos de Natal: rastro de brilhos no cursor (apenas mouse) e mini fogos de artifício no clique.
+// Desligue em site.christmas (src/utils/data.ts) depois das festas.
+---
+<script>
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) {
+    const canvas = document.createElement('canvas');
+    canvas.setAttribute('aria-hidden', 'true');
+    canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999';
+    document.body.appendChild(canvas);
+    const ctx = canvas.getContext('2d')!;
+    let dpr = 1;
+    const resize = () => {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(innerWidth * dpr);
+      canvas.height = Math.round(innerHeight * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resize();
+    window.addEventListener('resize', resize);
+
+    const COLORS = ['#e63946', '#c4162f', '#1fa34a', '#2ec26a', '#ffc400', '#ffd86b'];
+    const pick = () => COLORS[(Math.random() * COLORS.length) | 0];
+    const rand = (a: number, b: number) => a + Math.random() * (b - a);
+
+    type P = { x: number; y: number; vx: number; vy: number; life: number; max: number; size: number; color: string; kind: 'star' | 'dot'; g: number; f: number; rot: number };
+    const parts: P[] = [];
+    let running = false;
+
+    const drawStar = (x: number, y: number, r: number, rot: number) => {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(rot);
+      ctx.beginPath();
+      for (let i = 0; i < 4; i++) {
+        ctx.rotate(Math.PI / 2);
+        ctx.moveTo(0, 0);
+        ctx.quadraticCurveTo(r * 0.18, r * 0.18, 0, r);
+        ctx.quadraticCurveTo(-r * 0.18, r * 0.18, 0, 0);
+      }
+      ctx.fill();
+      ctx.restore();
+    };
+
+    const tick = () => {
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      for (let i = parts.length - 1; i >= 0; i--) {
+        const p = parts[i];
+        p.vx *= p.f; p.vy = p.vy * p.f + p.g;
+        p.x += p.vx; p.y += p.vy; p.rot += 0.08;
+        if (--p.life <= 0) { parts.splice(i, 1); continue; }
+        const a = p.life / p.max;
+        ctx.globalAlpha = a;
+        ctx.fillStyle = p.color;
+        if (p.kind === 'star') drawStar(p.x, p.y, p.size * (0.6 + a * 0.6), p.rot);
+        else { ctx.beginPath(); ctx.arc(p.x, p.y, p.size * (0.5 + a * 0.5), 0, Math.PI * 2); ctx.fill(); }
+      }
+      ctx.globalAlpha = 1;
+      if (parts.length) requestAnimationFrame(tick);
+      else { running = false; ctx.clearRect(0, 0, innerWidth, innerHeight); }
+    };
+    const add = (p: P) => {
+      if (parts.length > 450) parts.shift();
+      parts.push(p);
+      if (!running) { running = true; requestAnimationFrame(tick); }
+    };
+
+    // Rastro de brilhos: só com mouse/caneta (não em toque)
+    if (window.matchMedia('(pointer: fine)').matches) {
+      let lx = -99, ly = -99;
+      window.addEventListener('pointermove', (e) => {
+        if (e.pointerType === 'touch') return;
+        const dx = e.clientX - lx, dy = e.clientY - ly;
+        if (dx * dx + dy * dy < 64) return;
+        lx = e.clientX; ly = e.clientY;
+        const n = Math.random() < 0.5 ? 1 : 2;
+        for (let i = 0; i < n; i++) {
+          const max = rand(28, 46);
+          add({ x: e.clientX + rand(-4, 4), y: e.clientY + rand(-4, 4), vx: rand(-0.6, 0.6), vy: rand(-0.4, 0.6),
+            life: max, max, size: rand(3, 6.5), color: pick(), kind: Math.random() < 0.7 ? 'star' : 'dot', g: 0.03, f: 0.97, rot: rand(0, 3) });
+        }
+      }, { passive: true });
+    }
+
+    // Mini fogos no clique
+    window.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0) return;
+      const n = 26;
+      const base = pick();
+      for (let i = 0; i < n; i++) {
+        const ang = (Math.PI * 2 * i) / n + rand(-0.12, 0.12);
+        const sp = rand(2.2, 4.4);
+        const max = rand(38, 58);
+        add({ x: e.clientX, y: e.clientY, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp, life: max, max,
+          size: rand(1.8, 3), color: Math.random() < 0.6 ? base : pick(), kind: 'dot', g: 0.07, f: 0.94, rot: 0 });
+      }
+      for (let i = 0; i < 8; i++) {
+        const max = rand(40, 60);
+        add({ x: e.clientX, y: e.clientY, vx: rand(-1.6, 1.6), vy: rand(-2.4, 0.4), life: max, max,
+          size: rand(4, 7), color: '#ffc400', kind: 'star', g: 0.05, f: 0.95, rot: rand(0, 3) });
+      }
+    }, { passive: true });
+  }
+</script>

@@ -2,7 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProductCard from '@/components/ProductCard.astro';
 import Carousel from '@/components/Carousel.astro';
-import { allProducts, categories, getFeaturedProducts, getTopSold, getByMaxPrice, getBiggestDiscounts } from '@/utils/data';
+import { site, allProducts, categories, getFeaturedProducts, getTopSold, getByMaxPrice, getBiggestDiscounts } from '@/utils/data';
 
 const featured = getFeaturedProducts().slice(0, 4);
 const imgOf = (id: string) => allProducts.find((p) => p.id === id)?.image;
@@ -19,12 +19,6 @@ const catThumbs: Record<string, string | undefined> = {
   'drones': imgOf('MLB7920602458')
 };
 const cats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
-
-const heroProducts = [
-  { src: imgOf('MLB5619970196'), alt: 'Fone de ouvido Bluetooth sem fio', cls: 'hp-1' },
-  { src: imgOf('MLB4408183622'), alt: 'Headphone Bluetooth', cls: 'hp-2' },
-  { src: imgOf('MLB6984118852'), alt: 'Air Fryer', cls: 'hp-3' }
-];
 
 // Slides extras do banner rotativo (o 1º slide é o hero principal).
 const slides = [
@@ -59,6 +53,19 @@ const natalTabs = [
   { id: 'n100', label: 'De R$ 50 a R$ 100', items: getByMaxPrice(100, 50, 12) },
   { id: 'n200', label: 'De R$ 100 a R$ 200', items: getByMaxPrice(200, 100, 12) }
 ];
+
+// Produtos que giram em volta da modelo (carrossel orbital do 1º slide)
+const orbitProducts = ['MLB5619970196', 'MLB6984118852', 'MLB6556575264', 'MLB6184147314', 'MLB4408183622', 'MLB7920602458']
+  .map((id) => allProducts.find((p) => p.id === id))
+  .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+// Flocos de neve com posições fixas (sem aleatoriedade no build)
+const flakes = Array.from({ length: 18 }, (_, i) => ({
+  left: (i * 37 + 11) % 100,
+  delay: -((i * 1.7) % 9),
+  dur: 7 + ((i * 3) % 6),
+  size: 8 + ((i * 5) % 10)
+}));
 
 const promoBanners = [
   {
@@ -108,9 +115,14 @@ const promoBanners = [
         <div class="hero-person">
           <img src="https://images.unsplash.com/photo-1713256752744-fad1d7a8684c?auto=format&fit=crop&w=900&q=75" alt="" width="900" height="600" loading="eager" fetchpriority="high" />
         </div>
-        {heroProducts.map((p) => p.src && (
-          <div class={`hero-prod ${p.cls}`}><img src={p.src} alt={p.alt} width="220" height="220" loading="eager" /></div>
-        ))}
+        <div class="orbit-ring"></div>
+        <div class="orbit">
+          {orbitProducts.map((p, i) => (
+            <div class="orb">
+              <a class="orb-inner" href={`/produto/${p.slug}/`} tabindex="-1" aria-hidden="true"><img src={p.image} alt="" width="200" height="200" loading="eager" /></a>
+            </div>
+          ))}
+        </div>
         <span class="hero-badge">Ofertas<br />Imperdíveis!</span>
       </div>
     </section>
@@ -135,6 +147,11 @@ const promoBanners = [
         </div>
       </section>
     ))}
+    {site.christmas && (
+      <div class="snow" aria-hidden="true">
+        {flakes.map((fl) => <span style={`left:${fl.left}%;animation-delay:${fl.delay}s;animation-duration:${fl.dur}s;font-size:${fl.size}px`}>❄</span>)}
+      </div>
+    )}
     <button class="sl-arrow sl-prev" type="button" aria-label="Destaque anterior">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
     </button>
@@ -245,8 +262,10 @@ const promoBanners = [
     let cur = 0; let timer: number | undefined; let paused = false;
     const go = (n: number) => {
       cur = (n + slides.length) % slides.length;
+      const prev = slides.findIndex((s) => s.classList.contains('is-active'));
       slides.forEach((s, i) => {
         const on = i === cur;
+        s.classList.toggle('was-active', i === prev && !on);
         s.classList.toggle('is-active', on);
         s.setAttribute('aria-hidden', on ? 'false' : 'true');
         s.querySelectorAll('a').forEach((a) => a.setAttribute('tabindex', on ? '0' : '-1'));
@@ -270,6 +289,43 @@ const promoBanners = [
       if (Math.abs(dx) > 40) { go(cur + (dx < 0 ? 1 : -1)); start(); }
     });
     go(0); start();
+  }
+
+  // Carrossel orbital em elipse: itens de trás passam atrás da modelo, os da frente crescem.
+  const orbit = document.querySelector<HTMLElement>('.orbit');
+  if (orbit) {
+    const orbs = Array.from(orbit.querySelectorAll<HTMLElement>('.orb'));
+    const hero = orbit.closest('.hero') as HTMLElement | null;
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let rx = 290, ry = 118;
+    const readSize = () => {
+      const cs = getComputedStyle(orbit);
+      rx = parseFloat(cs.getPropertyValue('--rx')) || rx;
+      ry = parseFloat(cs.getPropertyValue('--ry')) || ry;
+    };
+    readSize();
+    window.addEventListener('resize', readSize);
+    let angle = 0, last = performance.now(), hover = false;
+    hero?.addEventListener('mouseenter', () => (hover = true));
+    hero?.addEventListener('mouseleave', () => (hover = false));
+    const place = () => {
+      orbs.forEach((o, i) => {
+        const a = angle + (i / orbs.length) * Math.PI * 2;
+        const depth = (Math.sin(a) + 1) / 2; // 0 = atrás, 1 = frente
+        const sc = 0.62 + 0.48 * depth;
+        o.style.transform = `translate(${(Math.cos(a) * rx).toFixed(1)}px, ${(Math.sin(a) * ry).toFixed(1)}px) scale(${sc.toFixed(3)})`;
+        o.style.zIndex = depth > 0.45 ? '3' : '1';
+        o.style.opacity = (0.7 + 0.3 * depth).toFixed(2);
+      });
+    };
+    const loop = (t: number) => {
+      const dt = Math.min(t - last, 50); last = t;
+      const active = hero?.classList.contains('is-active');
+      if (!hover && active && !document.hidden) { angle += dt * 0.00032; place(); }
+      requestAnimationFrame(loop);
+    };
+    place();
+    if (!still) requestAnimationFrame(loop);
   }
 
   // Abas de Natal
@@ -356,8 +412,36 @@ const promoBanners = [
 
   /* ---------- SLIDER ---------- */
   .hero-slider { position: relative; display: grid; }
-  .hero-slider > .slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .6s ease, visibility 0s linear .6s; }
-  .hero-slider > .slide.is-active { opacity: 1; visibility: visible; transition: opacity .6s ease; z-index: 1; }
+  .hero-slider { overflow: hidden; border-radius: 18px; }
+  .hero-slider > .slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateX(8%); transition: opacity .7s ease, transform .7s ease, visibility 0s linear .7s; }
+  .hero-slider > .slide.is-active { opacity: 1; visibility: visible; transform: none; transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); z-index: 1; }
+  .hero-slider > .slide.was-active { transform: translateX(-8%); }
+
+  /* Carrossel orbital: produtos girando em volta da modelo (posições calculadas no script) */
+  .hero-person { z-index: 2; }
+  .orbit, .orbit-ring { position: absolute; right: 160px; top: 52%; }
+  .orbit { --rx: 290; --ry: 118; --s: 104px; width: 0; height: 0; }
+  .orbit-ring {
+    width: 580px; height: 236px; margin: -118px -290px 0 0; border-radius: 50%; z-index: 1;
+    border: 3px dashed rgba(255,196,0,.55); pointer-events: none;
+  }
+  .orb { position: absolute; left: 0; top: 0; z-index: 1; will-change: transform; }
+  .orb-inner {
+    display: grid; place-items: center; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); border-radius: 50%;
+    background: #fff; border: 4px solid #fff; box-shadow: 0 12px 28px rgba(0,0,0,.35); overflow: hidden;
+  }
+  .orb-inner img { width: 80%; height: 80%; object-fit: contain; }
+  .orb:nth-child(odd) .orb-inner { border-color: #ffc400; }
+  .orb:nth-child(3n) .orb-inner { border-color: #e63946; }
+
+  /* Neve */
+  .snow { position: absolute; inset: 0; z-index: 5; pointer-events: none; overflow: hidden; border-radius: 18px; }
+  .snow span { position: absolute; top: -20px; color: rgba(255,255,255,.85); animation: snowfall linear infinite; text-shadow: 0 0 6px rgba(255,255,255,.6); }
+  @keyframes snowfall {
+    0% { transform: translate(0, -20px) rotate(0); opacity: 0; }
+    10% { opacity: 1; }
+    100% { transform: translate(30px, 420px) rotate(240deg); opacity: 0; }
+  }
   .slide.is-active .hero-prod { animation: pop .7s cubic-bezier(.2,.9,.3,1.3) both; }
   .slide.is-active .hero-prod:nth-of-type(2) { animation-delay: .08s; }
   .slide.is-active .hero-prod:nth-of-type(3) { animation-delay: .16s; }
@@ -382,7 +466,8 @@ const promoBanners = [
   .sl-dot { width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; background: rgba(255,255,255,.55); cursor: pointer; transition: width .3s, background .3s; }
   .sl-dot.on { width: 28px; background: var(--yellow); }
   @media (prefers-reduced-motion: reduce) {
-    .hero-slider > .slide, .slide.is-active .hero-prod { transition: none; animation: none; }
+    .hero-slider > .slide, .slide.is-active .hero-prod { transition: none; animation: none; transform: none; }
+    .snow { display: none; }
   }
 
   /* ---------- NATAL ---------- */
@@ -442,6 +527,9 @@ const promoBanners = [
   @media (max-width: 1100px) {
     .cat-strip { grid-template-columns: repeat(5, minmax(0,1fr)); }
     .hero-person { width: 340px; height: 340px; }
+    .orbit, .orbit-ring { right: 130px; }
+    .orbit { --rx: 250; --ry: 105; --s: 90px; }
+    .orbit-ring { width: 500px; height: 210px; margin: -105px -250px 0 0; }
     .hp-3 { width: 140px; height: 140px; }
   }
   @media (max-width: 980px) {
@@ -453,6 +541,10 @@ const promoBanners = [
     .hero-copy { padding: 2rem 1.5rem 0.5rem; }
     .hero-visual { min-height: 320px; }
     .hero-person { width: 300px; height: 300px; right: -20px; }
+    .orbit, .orbit-ring { right: 130px; }
+    .orbit { --rx: 200; --ry: 90; --s: 72px; }
+    .orbit-ring { width: 400px; height: 180px; margin: -90px -200px 0 0; }
+    .orb-inner { border-width: 3px; }
     .hp-1 { width: 110px; height: 110px; left: 4%; top: 52%; }
     .hp-2 { width: 96px; height: 96px; left: 10%; top: 8%; }
     .hp-3 { width: 124px; height: 124px; left: 30%; top: 40%; }
@@ -473,6 +565,9 @@ const promoBanners = [
   }
   @media (max-width: 480px) {
     .hero-person { width: 250px; height: 250px; right: -50px; }
+    .orbit, .orbit-ring { right: 75px; }
+    .orbit { --rx: 170; --ry: 80; --s: 62px; }
+    .orbit-ring { width: 340px; height: 160px; margin: -80px -170px 0 0; }
     .hp-3 { left: 26%; }
     .s-3 { display: none; }
   }

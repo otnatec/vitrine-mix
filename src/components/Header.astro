@@ -1,4 +1,4 @@
-﻿---
+---
 import { categories, site } from '@/utils/data';
 const path = Astro.url.pathname;
 const navCats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
@@ -27,6 +27,14 @@ const navIcons: Record<string, string> = {
   <div class="container header-main">
     <a class="brand" href="/" aria-label={`${site.name} - página inicial`}>
       <span class="brand-icon" aria-hidden="true">
+      {site.christmas && (
+        <svg class="santa-hat" width="38" height="30" viewBox="0 0 38 30" aria-hidden="true">
+          <path d="M5 22C8 10 16 3 26 4c5 .5 8 4 9 9-3-3-6-3-8-1 2 4 2 8 1 10z" fill="#d62839"/>
+          <path d="M5 22C8 10 16 3 26 4" fill="none" stroke="#a5172a" stroke-width="1.5"/>
+          <rect x="2" y="20" width="29" height="8" rx="4" fill="#fff"/>
+          <circle cx="34" cy="14" r="4" fill="#fff"/>
+        </svg>
+      )}
         <svg width="44" height="44" viewBox="0 0 64 64" fill="none">
           <path d="M14 22h36l-3 30H17L14 22z" fill="#FFC400"/>
           <path d="M24 22V16a8 8 0 0116 0v6" stroke="#FFC400" stroke-width="4" stroke-linecap="round"/>
@@ -88,6 +96,7 @@ const navIcons: Record<string, string> = {
       </a>
     </div>
   </nav>
+  {site.christmas && <div class="xmas-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>}
 </header>
 
 <div class="fav-drawer" id="fav-drawer" aria-hidden="true">
@@ -147,7 +156,31 @@ const navIcons: Record<string, string> = {
   .site-header { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 20px rgba(0,0,0,.2); }
   .header-main { display: grid; grid-template-columns: auto 1fr auto; gap: 1.25rem; align-items: center; padding: 0.9rem 0; }
   .brand { display: inline-flex; align-items: center; gap: 0.6rem; }
+  .brand-icon { position: relative; display: inline-block; }
   .brand-icon svg { width: 56px; height: 56px; }
+  .brand-icon .santa-hat { position: absolute; width: 40px; height: 32px; left: -9px; top: -13px; transform: rotate(-18deg); filter: drop-shadow(0 2px 3px rgba(0,0,0,.35)); }
+
+  /* Pisca-pisca de Natal pendurado sob o menu */
+  .xmas-lights {
+    position: absolute; left: 0; right: 0; bottom: -14px; height: 22px; overflow: hidden; pointer-events: none;
+    display: flex; justify-content: space-around; padding: 0 8px; z-index: 2;
+  }
+  .xmas-lights::before {
+    content: ''; position: absolute; left: 0; right: 0; top: -14px; height: 22px;
+    background: radial-gradient(ellipse 22px 14px at 50% 0, transparent 92%, #1b5e20 93%, #1b5e20 100%, transparent 101%) 0 0 / 44px 22px repeat-x;
+    opacity: .9;
+  }
+  .xmas-lights i {
+    position: relative; width: 8px; height: 12px; margin-top: 4px; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    background: #e63946; box-shadow: 0 0 8px 2px rgba(230,57,70,.75); animation: twinkle 1.6s ease-in-out infinite;
+  }
+  .xmas-lights i::before { content: ''; position: absolute; left: 1.5px; top: -3px; width: 5px; height: 4px; border-radius: 1px; background: #3a4a5c; }
+  .xmas-lights i:nth-child(4n+2) { background: #2ec26a; box-shadow: 0 0 8px 2px rgba(46,194,106,.75); animation-delay: .4s; }
+  .xmas-lights i:nth-child(4n+3) { background: #ffc400; box-shadow: 0 0 8px 2px rgba(255,196,0,.8); animation-delay: .8s; }
+  .xmas-lights i:nth-child(4n) { background: #4fc3f7; box-shadow: 0 0 8px 2px rgba(79,195,247,.75); animation-delay: 1.2s; }
+  .xmas-lights i:nth-child(odd) { margin-top: 6px; }
+  @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .35; box-shadow: none; } }
+  @media (prefers-reduced-motion: reduce) { .xmas-lights i { animation: none; } }
   .brand-name { display: block; font-size: 2.15rem; font-weight: 900; line-height: 1; letter-spacing: -0.02em; color: #fff; }
   .brand-name span { color: var(--yellow); }
   .brand-slogan { display: block; font-size: 0.8rem; font-style: italic; font-weight: 600; color: #fff; margin-top: 0.2rem; }

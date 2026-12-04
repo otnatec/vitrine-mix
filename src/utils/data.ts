@@ -76,6 +76,8 @@ export function discountPercent(current: number, original?: number | null): numb
 
 export const site = {
   name: 'Vitrini Mix',
+  // Tema de Natal (luzes, gorro, neve, brilhos e fogos). Troque para false depois das festas.
+  christmas: true,
   slogan: 'Achados que facilitam sua vida!',
   tagline: 'Achados que facilitam sua vida!',
   description:
