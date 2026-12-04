@@ -18,22 +18,9 @@ const path = Astro.url.pathname;
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L3 13V3h10l7.6 7.6a2 2 0 010 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
     <span>Ofertas</span>
   </a>
-  <button type="button" id="bn-favs">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5 5 0 00-7.1 0L12 6.3l-1.7-1.7a5 5 0 00-7.1 7.1l1.7 1.7L12 20.5l7.1-7.1 1.7-1.7a5 5 0 000-7.1z"/></svg>
-    <span>Favoritos</span>
-    <em class="bn-count" id="bn-count" hidden>0</em>
-  </button>
 </nav>
 
 <script>
-  const KEY = 'vitrini_favs';
-  const count = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]').length; } catch { return 0; } };
-  const badge = document.getElementById('bn-count');
-  const paint = () => { if (!badge) return; const n = count(); badge.textContent = String(n); badge.hidden = n === 0; };
-  paint();
-  window.addEventListener('vitrini:fav-updated', paint);
-  window.addEventListener('storage', paint);
-  document.getElementById('bn-favs')?.addEventListener('click', () => document.getElementById('fav-btn')?.click());
   document.getElementById('bn-search')?.addEventListener('click', (e) => {
     const q = document.getElementById('header-q') as HTMLInputElement | null;
     if (!q || q.offsetParent === null) return;
@@ -47,7 +34,7 @@ const path = Astro.url.pathname;
   .bottom-nav { display: none; }
   @media (max-width: 800px) {
     .bottom-nav {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; display: grid; grid-template-columns: repeat(5, 1fr);
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; display: grid; grid-template-columns: repeat(4, 1fr);
       background: #fff; border-top: 1px solid var(--border); box-shadow: 0 -6px 20px rgba(6,26,56,.08);
       padding: 0.35rem 0.25rem calc(0.35rem + env(safe-area-inset-bottom));
     }
@@ -57,10 +44,6 @@ const path = Astro.url.pathname;
     }
     .bottom-nav .on { color: var(--blue); }
     .bottom-nav .on svg { stroke-width: 2.4; }
-    .bn-count {
-      position: absolute; top: 0; left: calc(50% + 6px); min-width: 18px; height: 18px; padding: 0 4px; border-radius: 999px;
-      background: #e63946; color: #fff; font-style: normal; font-size: 0.68rem; font-weight: 800; display: grid; place-items: center;
-    }
     :global(body) { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   }
 </style>

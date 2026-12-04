@@ -14,9 +14,6 @@ const stars = product.rating ? Math.round((product.rating / 5) * 100) : 0;
   <a class="img-wrap" href={`/produto/${product.slug}/`}>
     <img src={product.image} alt={product.name} loading="lazy" width="600" height="600" />
     {discount && <span class="badge badge-discount tag">-{discount}%</span>}
-    <button class="fav-add" type="button" aria-label="Salvar produto" data-fav={JSON.stringify({id: product.id, name: product.name, url: `/produto/${product.slug}/`, image: product.image, price: formatBRL(product.priceCurrent)})}>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5 5 0 00-7.1 0L12 6.3l-1.7-1.7a5 5 0 00-7.1 7.1l1.7 1.7L12 20.5l7.1-7.1 1.7-1.7a5 5 0 000-7.1z"/></svg>
-    </button>
   </a>
   <div class="body">
     {cat && <a class="badge badge-cat" href={`/categoria/${cat.slug}/`}>{cat.name}</a>}
@@ -42,22 +39,6 @@ const stars = product.rating ? Math.round((product.rating / 5) * 100) : 0;
   </div>
 </article>
 
-<script>
-  const KEY = 'vitrini_favs';
-  const getFavs = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
-  const setFavs = (v) => localStorage.setItem(KEY, JSON.stringify(v));
-  document.querySelectorAll('.fav-add:not([data-bound])').forEach((btn) => {
-    btn.setAttribute('data-bound', '1');
-    btn.addEventListener('click', (e) => {
-      e.preventDefault(); e.stopPropagation();
-      const data = JSON.parse(btn.getAttribute('data-fav') || '{}');
-      const favs = getFavs();
-      if (!favs.find(f => f.id === data.id)) { favs.push(data); setFavs(favs); }
-      btn.classList.add('saved');
-      window.dispatchEvent(new Event('vitrini:fav-updated'));
-    });
-  });
-</script>
 
 <style>
   .product-card { display: flex; flex-direction: column; height: 100%; background: #fff; }
@@ -65,9 +46,6 @@ const stars = product.rating ? Math.round((product.rating / 5) * 100) : 0;
   .img-wrap img { width: 100%; height: 100%; object-fit: contain; padding: 8%; transition: transform .35s; }
   .product-card:hover .img-wrap img { transform: scale(1.03); }
   .tag { position: absolute; top: 0.75rem; left: 0.75rem; font-size: 0.8rem; padding: 0.3rem 0.65rem; }
-  .fav-add { position: absolute; top: 0.75rem; right: 0.75rem; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: var(--navy); display: grid; place-items: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
-  .fav-add:hover, .fav-add.saved { color: #e63946; }
-  .fav-add.saved svg { fill: currentColor; }
   .body { padding: 1rem 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.5rem; flex: 1; }
   .body .badge-cat { align-self: flex-start; }
   h3 { font-size: 1rem; margin: 0; line-height: 1.4; min-height: 2.8em; }
