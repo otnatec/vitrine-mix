@@ -6,14 +6,16 @@
     "category": "eletronicos-tecnologia",
     "description": "Fone over-ear sem fio com cancelamento ativo de ruído (ANC) e som de alta definição. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_799382-MLA100027685329_122025-AB.webp",
-    "priceCurrent": 164.74,
+    "priceCurrent": 119,
     "priceOriginal": 399.9,
     "affiliateLink": "https://meli.la/1BhxfBD",
     "active": true,
     "featured": true,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5619970196",
@@ -29,7 +31,9 @@
     "featured": false,
     "rating": 4.6,
     "sold": 50000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7825986356",
@@ -45,23 +49,27 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4603236437",
     "name": "Fone Clip-on Bluetooth 6.0 Esportivo 60h",
     "slug": "fone-clip-on-bluetooth-6-0-esportivo-60h",
     "category": "eletronicos-tecnologia",
-    "description": "Fone de encaixe na orelha, ideal para treinos, com até 60 horas de bateria. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 5 mil vendidos).",
+    "description": "Fone de encaixe na orelha, ideal para treinos, com até 60 horas de bateria. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 5 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_905242-MLB111308268319_052026-AB.webp",
     "priceCurrent": 66,
     "priceOriginal": 105,
     "affiliateLink": "https://meli.la/1eYABWS",
     "active": true,
     "featured": false,
-    "rating": 4.7,
+    "rating": 4.8,
     "sold": 5000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4422182615",
@@ -70,14 +78,16 @@
     "category": "eletronicos-tecnologia",
     "description": "Mini projetor com Wi-Fi, Bluetooth e apps para montar um cinema em casa. Um dos mais vendidos no Mercado Livre (nota 4,5, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_644480-MLA121210336795_112026-AB.webp",
-    "priceCurrent": 188.99,
+    "priceCurrent": 193.19,
     "priceOriginal": 419.9,
     "affiliateLink": "https://meli.la/2dwLfJf",
     "active": true,
     "featured": false,
     "rating": 4.5,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 209.99,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB7143036282",
@@ -86,14 +96,16 @@
     "category": "casa-decoracao",
     "description": "Jogo completo de panelas antiaderentes para o dia a dia na cozinha. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 100 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_660948-MLB119040662448_112026-AB.webp",
-    "priceCurrent": 177.65,
+    "priceCurrent": 188.99,
     "priceOriginal": 299,
     "affiliateLink": "https://meli.la/1yZh6YT",
     "active": true,
     "featured": true,
     "rating": 4.7,
     "sold": 100000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5249237701",
@@ -109,14 +121,16 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4811201283",
     "name": "Cafeteira Italiana Inox 6 Xícaras",
     "slug": "cafeteira-italiana-inox-6-xicaras",
     "category": "casa-decoracao",
-    "description": "Cafeteira italiana em aço inoxidável, compatível com fogão de indução. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1000 vendidos).",
+    "description": "Cafeteira italiana em aço inoxidável, compatível com fogão de indução. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_881945-MLA113523297381_062026-AB.webp",
     "priceCurrent": 52.99,
     "priceOriginal": 99.99,
@@ -125,14 +139,16 @@
     "featured": false,
     "rating": 4.8,
     "sold": 1000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7773414556",
     "name": "Jogo de Lençol Queen 400 Fios 3 Peças",
     "slug": "jogo-de-lencol-queen-400-fios-3-pecas",
     "category": "casa-decoracao",
-    "description": "Jogo de lençol queen com elástico, toque macio e acabamento hotelaria. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1000 vendidos).",
+    "description": "Jogo de lençol queen com elástico, toque macio e acabamento hotelaria. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_930649-MLA118979603571_102026-AB.webp",
     "priceCurrent": 34.9,
     "priceOriginal": 49.9,
@@ -141,7 +157,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 1000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6984118852",
@@ -151,13 +169,15 @@
     "description": "Fritadeira sem óleo e forno 12 litros com painel digital e 2000 W. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 5 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_685594-MLB112261821980_062026-AB.webp",
     "priceCurrent": 449,
-    "priceOriginal": 498.89,
+    "priceOriginal": null,
     "affiliateLink": "https://meli.la/1U9Zjqx",
     "active": true,
     "featured": true,
     "rating": 4.9,
     "sold": 5000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 498.89,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB7069530788",
@@ -173,7 +193,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB2779401126",
@@ -189,7 +211,9 @@
     "featured": true,
     "rating": 4.9,
     "sold": 250000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7141848420",
@@ -205,7 +229,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7167741766",
@@ -221,7 +247,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 5000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "com cupom"
   },
   {
     "id": "MLB6690170030",
@@ -230,14 +258,16 @@
     "category": "beleza-cuidados-pessoais",
     "description": "Aparador para barba, nariz e pelos, sem fio e recarregável. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_754437-MLA99453200484_112025-AB.webp",
-    "priceCurrent": 49.89,
+    "priceCurrent": 55.99,
     "priceOriginal": 78.89,
     "affiliateLink": "https://meli.la/2zXDvHL",
     "active": true,
     "featured": false,
     "rating": 4.6,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4803671038",
@@ -253,7 +283,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 100000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6572893918",
@@ -262,14 +294,16 @@
     "category": "moda-acessorios",
     "description": "Vestido longo de alça fina, leve e estampado, com bolsos laterais. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 5 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_928418-MLB114959610359_072026-AB.webp",
-    "priceCurrent": 72.9,
-    "priceOriginal": 189.9,
+    "priceCurrent": 81.86,
+    "priceOriginal": null,
     "affiliateLink": "https://meli.la/2gpV1Th",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 5000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6549786496",
@@ -285,7 +319,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6611777342",
@@ -301,7 +337,9 @@
     "featured": false,
     "rating": 4.6,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6161539652",
@@ -317,7 +355,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4765885091",
@@ -333,7 +373,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 5000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 142.39,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5829996294",
@@ -349,7 +391,9 @@
     "featured": true,
     "rating": 4.7,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB3608156951",
@@ -358,14 +402,16 @@
     "category": "ferramentas",
     "description": "Lavadora leve com 90 bar de pressão para limpeza de quintal, carro e calçada. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 50 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_875655-MLA110077072290_042026-AB.webp",
-    "priceCurrent": 319,
+    "priceCurrent": 296.67,
     "priceOriginal": 528,
     "affiliateLink": "https://meli.la/2Pkz9EV",
     "active": true,
     "featured": true,
     "rating": 4.8,
     "sold": 50000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 319,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4852899399",
@@ -381,7 +427,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 5000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4779384361",
@@ -390,14 +438,16 @@
     "category": "ferramentas",
     "description": "Multímetro digital compacto para medições elétricas. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_982076-MLB112116018918_062026-AB.webp",
-    "priceCurrent": 32.75,
+    "priceCurrent": 35.15,
     "priceOriginal": 49.9,
     "affiliateLink": "https://meli.la/1ezvk9d",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6851434528",
@@ -406,14 +456,16 @@
     "category": "ferramentas",
     "description": "Nível a laser de alta precisão com régua para instalações e reformas. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_819482-MLB117918644021_092026-AB.webp",
-    "priceCurrent": 28.15,
+    "priceCurrent": 24.49,
     "priceOriginal": 51.99,
     "affiliateLink": "https://meli.la/24dg2sz",
     "active": true,
     "featured": false,
     "rating": 4.6,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 28.15,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5271448253",
@@ -429,7 +481,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 5000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4561598525",
@@ -445,7 +499,9 @@
     "featured": true,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4970343919",
@@ -461,7 +517,9 @@
     "featured": false,
     "rating": 4.7,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4548344139",
@@ -470,21 +528,23 @@
     "category": "pet-shop",
     "description": "Comprimido contra pulgas e carrapatos para cães de 10 a 20 kg. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_825287-MLA120240896570_112026-AB.webp",
-    "priceCurrent": 49.3,
+    "priceCurrent": 37.3,
     "priceOriginal": 121.9,
     "affiliateLink": "https://meli.la/1BbEwhi",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 43.88,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5359270804",
     "name": "Colar Elizabetano Ajustável e Dobrável",
     "slug": "colar-elizabetano-ajustavel-e-dobravel",
     "category": "pet-shop",
-    "description": "Cone de proteção pós-cirúrgico para cães e gatos, ajustável. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1000 vendidos).",
+    "description": "Cone de proteção pós-cirúrgico para cães e gatos, ajustável. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_846046-MLB119995551542_112026-AB-colar-elizabetano-de-cone-para-gatos-ces-ajustavel-dobravel.webp",
     "priceCurrent": 48.3,
     "priceOriginal": 69,
@@ -493,7 +553,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 1000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4433483394",
@@ -502,21 +564,23 @@
     "category": "ofertas-oportunidades",
     "description": "Máquina de costura com 23 pontos, robusta e fácil de usar. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 50 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_644742-MLA99455776856_112025-AB.webp",
-    "priceCurrent": 1282,
+    "priceCurrent": 1241,
     "priceOriginal": 2833,
     "affiliateLink": "https://meli.la/2UgFxwC",
     "active": true,
     "featured": true,
     "rating": 4.9,
     "sold": 50000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 1349,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4061169889",
     "name": "Robô Aspirador Amvox 3 em 1 Bivolt",
     "slug": "robo-aspirador-amvox-3-em-1-bivolt",
     "category": "ofertas-oportunidades",
-    "description": "Robô aspirador com 3 funções para manter a casa limpa sozinho. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 100 vendidos).",
+    "description": "Robô aspirador com 3 funções para manter a casa limpa sozinho. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 500 vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_890311-MLA120712882694_112026-AB.webp",
     "priceCurrent": 179.9,
     "priceOriginal": 549.9,
@@ -524,8 +588,10 @@
     "active": true,
     "featured": false,
     "rating": 4.8,
-    "sold": 100,
-    "checkedAt": "2026-12-03"
+    "sold": 500,
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4570835531",
@@ -541,7 +607,9 @@
     "featured": false,
     "rating": 4.6,
     "sold": 10000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 104.79,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4462175099",
@@ -550,30 +618,34 @@
     "category": "ofertas-oportunidades",
     "description": "Cadeira giratória com encosto em tela mesh e espuma confortável. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 100 vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_704151-MLB116985411119_082026-AB.webp",
-    "priceCurrent": 109.99,
+    "priceCurrent": 93.49,
     "priceOriginal": 360.93,
     "affiliateLink": "https://meli.la/1oinDRi",
     "active": true,
     "featured": false,
     "rating": 4.9,
     "sold": 100,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": 109.99,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4080564733",
     "name": "Cama Box Baú Casal com Colchão Molas Ensacadas",
     "slug": "cama-box-bau-casal-com-colchao-molas-ensacadas",
     "category": "ofertas-oportunidades",
-    "description": "Conjunto box baú casal com colchão de molas ensacadas. Um dos mais vendidos no Mercado Livre (nota 4,5, mais de 1000 vendidos).",
+    "description": "Conjunto box baú casal com colchão de molas ensacadas. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_723238-MLA95700707152_102025-AB.webp",
     "priceCurrent": 395.67,
     "priceOriginal": 1199,
     "affiliateLink": "https://meli.la/2M2xAKW",
     "active": true,
     "featured": false,
-    "rating": 4.5,
+    "rating": 4.6,
     "sold": 1000,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4580386889",
@@ -589,7 +661,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB6976944148",
@@ -605,7 +679,9 @@
     "featured": false,
     "rating": 4.6,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4957853165",
@@ -621,7 +697,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 250000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 1099,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB7685286148",
@@ -630,14 +708,16 @@
     "category": "eletronicos-tecnologia",
     "description": "Monitor Full HD com 144 Hz, 1 ms, HDR10, G-SYNC e FreeSync. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_896633-MLA120723721883_112026-AB.webp",
-    "priceCurrent": 728.1,
+    "priceCurrent": 744.28,
     "priceOriginal": 1039,
     "affiliateLink": "https://meli.la/13EaAoS",
     "active": true,
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4587377807",
@@ -646,14 +726,16 @@
     "category": "eletronicos-tecnologia",
     "description": "Fone sem fio e com cabo P2, dobrável, com microfone e carregamento USB-C. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 100 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-AB.webp",
-    "priceCurrent": 78.9,
+    "priceCurrent": 71.01,
     "priceOriginal": 149,
     "affiliateLink": "https://meli.la/1tEU4Tp",
     "active": true,
     "featured": false,
     "rating": 4.9,
     "sold": 100000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 78.9,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB7565419828",
@@ -662,14 +744,16 @@
     "category": "eletronicos-tecnologia",
     "description": "Smart TV 4K com Mini LED, processador α7, HDR10, Wi-Fi, Bluetooth e webOS. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_667381-MLA115301100883_072026-AB.webp",
-    "priceCurrent": 2498,
+    "priceCurrent": 2431,
     "priceOriginal": 3099,
     "affiliateLink": "https://meli.la/2sHBp3P",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5980818460",
@@ -678,30 +762,34 @@
     "category": "eletronicos-tecnologia",
     "description": "Caixa potente para festas e karaokê, com microfone, USB e Bluetooth. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 5 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_782932-MLA99490697473_112025-AB.webp",
-    "priceCurrent": 279,
+    "priceCurrent": 237.15,
     "priceOriginal": 429.89,
     "affiliateLink": "https://meli.la/1niT3Ht",
     "active": true,
     "featured": false,
     "rating": 4.6,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 279,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4803444412",
     "name": "Air Fryer Philips Walita XL HD9206",
     "slug": "air-fryer-philips-walita-xl-hd9206",
     "category": "casa-decoracao",
-    "description": "Fritadeira sem óleo de tamanho XL, da Philips Walita. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 10 mil vendidos).",
+    "description": "Fritadeira sem óleo de tamanho XL, da Philips Walita. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_793048-MLA99873504395_112025-AB.webp",
     "priceCurrent": 399,
     "priceOriginal": 699.9,
     "affiliateLink": "https://meli.la/21LWLwY",
     "active": true,
     "featured": false,
-    "rating": 4.9,
+    "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5483770483",
@@ -717,7 +805,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB3820246975",
@@ -733,7 +823,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 50000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB3562700313",
@@ -749,7 +841,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5090897391",
@@ -765,46 +859,52 @@
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB8051148580",
     "name": "Kit 2 Câmeras de Segurança Wi-Fi 360°",
     "slug": "kit-2-cameras-de-seguranca-wi-fi-360",
     "category": "casa-decoracao",
-    "description": "Câmeras externas com lente dupla, visão noturna colorida, áudio e detecção de movimento. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1000 vendidos).",
+    "description": "Câmeras externas com lente dupla, visão noturna colorida, áudio e detecção de movimento. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_825963-MLA117962991031_092026-AB.webp",
-    "priceCurrent": 249.99,
+    "priceCurrent": 237,
     "priceOriginal": 420,
     "affiliateLink": "https://meli.la/1Z5ZXjh",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6194621110",
     "name": "Jogo de Jantar 10 Peças Ryo Maresia",
     "slug": "jogo-de-jantar-10-pecas-ryo-maresia",
     "category": "casa-decoracao",
-    "description": "Aparelho de jantar com design moderno para o dia a dia. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Aparelho de jantar com design moderno para o dia a dia. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_956800-MLA105087248712_012026-AB.webp",
-    "priceCurrent": 299.9,
+    "priceCurrent": 254.91,
     "priceOriginal": 323.89,
     "affiliateLink": "https://meli.la/1V3mzLv",
     "active": true,
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5906056528",
     "name": "Kit Dove Shampoo, Condicionador e Máscara",
     "slug": "kit-dove-shampoo-condicionador-e-mascara",
     "category": "beleza-cuidados-pessoais",
-    "description": "Kit Nutrição + Tri-óleos para cabelos nutridos e macios. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Kit Nutrição + Tri-óleos para cabelos nutridos e macios. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_936469-MLA108702635869_032026-AB.webp",
     "priceCurrent": 78.49,
     "priceOriginal": 129.9,
@@ -813,14 +913,16 @@
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7191399554",
     "name": "Perfume Árabe Yara Feminino 100 ml",
     "slug": "perfume-arabe-yara-feminino-100-ml",
     "category": "beleza-cuidados-pessoais",
-    "description": "Perfume feminino doce, de alta fixação. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1000 vendidos).",
+    "description": "Perfume feminino doce, de alta fixação. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_651457-MLB113444460180_072026-AB.webp",
     "priceCurrent": 99.99,
     "priceOriginal": 199.99,
@@ -829,7 +931,9 @@
     "featured": false,
     "rating": 4.7,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5213949270",
@@ -845,14 +949,16 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB3964951291",
     "name": "Kit Facial Kokeshi com Óleo de Rosa Mosqueta",
     "slug": "kit-facial-kokeshi-com-oleo-de-rosa-mosqueta",
     "category": "beleza-cuidados-pessoais",
-    "description": "Renovadores faciais com óleo de arroz, rosa mosqueta e pantenol. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1000 vendidos).",
+    "description": "Renovadores faciais com óleo de arroz, rosa mosqueta e pantenol. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_641408-MLA118367993594_102026-AB.webp",
     "priceCurrent": 55.71,
     "priceOriginal": 81.9,
@@ -861,30 +967,34 @@
     "featured": false,
     "rating": 4.8,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB7996287590",
     "name": "Hidratante Corporal Cuide-se Bem Deleite 400 ml",
     "slug": "hidratante-corporal-cuide-se-bem-deleite-400-ml",
     "category": "beleza-cuidados-pessoais",
-    "description": "Hidratante O Boticário com fragrância de caramelo. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Hidratante O Boticário com fragrância de caramelo. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_689131-MLA109591266564_042026-AB.webp",
-    "priceCurrent": 57.9,
+    "priceCurrent": 59,
     "priceOriginal": null,
     "affiliateLink": "https://meli.la/2ahCufN",
     "active": true,
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5578757137",
     "name": "Perfume Club de Nuit Armaf Masculino 105 ml",
     "slug": "perfume-club-de-nuit-armaf-masculino-105-ml",
     "category": "beleza-cuidados-pessoais",
-    "description": "Perfume masculino importado, eau de toilette. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 1000 vendidos).",
+    "description": "Perfume masculino importado, eau de toilette. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_996501-MLA120458813067_102026-AB.webp",
     "priceCurrent": 206.1,
     "priceOriginal": 229,
@@ -893,7 +1003,9 @@
     "featured": false,
     "rating": 4.6,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB6415235420",
@@ -909,23 +1021,27 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4654906105",
     "name": "Tênis Olimp Masculino Esportivo",
     "slug": "tenis-olimp-masculino-esportivo",
     "category": "moda-acessorios",
-    "description": "Tênis para academia e caminhada, leve e confortável. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 10 mil vendidos).",
+    "description": "Tênis para academia e caminhada, leve e confortável. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_798070-MLB105904982752_022026-AB.webp",
     "priceCurrent": 89.9,
     "priceOriginal": 279.9,
     "affiliateLink": "https://meli.la/2NBEqmP",
     "active": true,
     "featured": false,
-    "rating": 4.7,
+    "rating": 4.6,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7479153280",
@@ -941,7 +1057,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB2765715868",
@@ -957,7 +1075,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5252165310",
@@ -973,7 +1093,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 149.9,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB6474811228",
@@ -989,7 +1111,9 @@
     "featured": false,
     "rating": 4.6,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "com cupom"
   },
   {
     "id": "MLB4043205165",
@@ -998,14 +1122,16 @@
     "category": "ferramentas",
     "description": "Compressor elétrico para encher pneus, bolas e boias. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 50 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_895167-MLA121127433469_112026-AB.webp",
-    "priceCurrent": 268.38,
+    "priceCurrent": 254.96,
     "priceOriginal": 459,
     "affiliateLink": "https://meli.la/1cW43iu",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 50000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 268.38,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5026981932",
@@ -1021,7 +1147,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7723747770",
@@ -1030,14 +1158,16 @@
     "category": "ferramentas",
     "description": "Jogo de soquetes em cromo vanádio para manutenção. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 250 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_609611-MLA99356961706_112025-AB.webp",
-    "priceCurrent": 24.35,
+    "priceCurrent": 27.99,
     "priceOriginal": 29.99,
     "affiliateLink": "https://meli.la/2ZZdESv",
     "active": true,
     "featured": false,
     "rating": 4.6,
     "sold": 250000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4254251067",
@@ -1046,21 +1176,23 @@
     "category": "ferramentas",
     "description": "Alicate profissional para eletricista. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 5 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_892328-MLB117445053871_092026-AB.webp",
-    "priceCurrent": 23.89,
-    "priceOriginal": 28.11,
+    "priceCurrent": 28.11,
+    "priceOriginal": null,
     "affiliateLink": "https://meli.la/1ekWN5T",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4786967488",
     "name": "Maleta de Ferramentas 129 Peças",
     "slug": "maleta-de-ferramentas-129-pecas",
     "category": "ferramentas",
-    "description": "Kit completo de ferramentas em estojo plástico. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Kit completo de ferramentas em estojo plástico. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_831291-MLB114198224250_082026-AB.webp",
     "priceCurrent": 149.9,
     "priceOriginal": 249.9,
@@ -1069,7 +1201,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6147783144",
@@ -1085,7 +1219,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "com cupom"
   },
   {
     "id": "MLB5180236943",
@@ -1101,14 +1237,16 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7651222848",
     "name": "Escova Removedora de Subpelos para Cães",
     "slug": "escova-removedora-de-subpelos-para-caes",
     "category": "pet-shop",
-    "description": "Desembolador que remove pelos soltos e nós. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1000 vendidos).",
+    "description": "Desembolador que remove pelos soltos e nós. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_927686-MLA122300709097_112026-AB.webp",
     "priceCurrent": 27.49,
     "priceOriginal": 49.99,
@@ -1117,30 +1255,34 @@
     "featured": false,
     "rating": 4.8,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4386829535",
     "name": "Ração Úmida Friskies Filhotes Kit 15 Sachês",
     "slug": "racao-umida-friskies-filhotes-kit-15-saches",
     "category": "pet-shop",
-    "description": "Sachês de carne para gatos filhotes. Um dos mais vendidos no Mercado Livre (nota 5,0, mais de 10 mil vendidos).",
+    "description": "Sachês de carne para gatos filhotes. Um dos mais vendidos no Mercado Livre (nota 5, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_797553-MLA109736188811_032026-AB.webp",
-    "priceCurrent": 39.36,
+    "priceCurrent": 34.24,
     "priceOriginal": 78.9,
     "affiliateLink": "https://meli.la/1znxNwR",
     "active": true,
     "featured": false,
-    "rating": 5.0,
+    "rating": 5,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 39.36,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5160058362",
     "name": "Mordedor Pelúcia Dinossauro para Cachorro",
     "slug": "mordedor-pelucia-dinossauro-para-cachorro",
     "category": "pet-shop",
-    "description": "Brinquedo resistente para cães que adoram morder. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1000 vendidos).",
+    "description": "Brinquedo resistente para cães que adoram morder. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_732561-MLB111957707479_052026-AB-mordedor-pet-dinossauro-pelucia-brinquedo-cachorro-forte.webp",
     "priceCurrent": 34.9,
     "priceOriginal": 63.9,
@@ -1149,7 +1291,9 @@
     "featured": false,
     "rating": 4.7,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5309383402",
@@ -1165,14 +1309,16 @@
     "featured": false,
     "rating": 4.6,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB2068541630",
     "name": "Rasqueadeira Furminator para Cães Grandes",
     "slug": "rasqueadeira-furminator-para-caes-grandes",
     "category": "pet-shop",
-    "description": "Escova que reduz a queda de pelos dos cães. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Escova que reduz a queda de pelos dos cães. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_996264-MLB104156906476_012026-AB-rasqueadeira-furminator-para-ces-grandes-brinde.webp",
     "priceCurrent": 125,
     "priceOriginal": null,
@@ -1181,14 +1327,16 @@
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4002847499",
     "name": "Gazebo de Camping Arpenaz 6 Pessoas",
     "slug": "gazebo-de-camping-arpenaz-6-pessoas",
     "category": "ofertas-oportunidades",
-    "description": "Gazebo de camping espaçoso, para até 6 pessoas. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Gazebo de camping espaçoso, para até 6 pessoas. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_731400-MLA96402048647_102025-AB.webp",
     "priceCurrent": 1079,
     "priceOriginal": 2863,
@@ -1197,7 +1345,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5101792381",
@@ -1213,7 +1363,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7991820058",
@@ -1229,14 +1381,16 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 197,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4640550769",
     "name": "Projetor Intelbras PFL6410 Full HD 6100 Lúmens",
     "slug": "projetor-intelbras-pfl6410-full-hd-6100-lumens",
     "category": "ofertas-oportunidades",
-    "description": "Projetor Full HD de alto brilho para apresentações e filmes. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1000 vendidos).",
+    "description": "Projetor Full HD de alto brilho para apresentações e filmes. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_749985-MLA95832608515_102025-AB.webp",
     "priceCurrent": 998.99,
     "priceOriginal": 2138,
@@ -1245,7 +1399,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB3534874263",
@@ -1254,14 +1410,16 @@
     "category": "ofertas-oportunidades",
     "description": "Cozinha modulada completa com armário e balcão. Um dos mais vendidos no Mercado Livre (nota 4,6, mais de 50 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_944352-MLA117816977754_102026-AB.webp",
-    "priceCurrent": 608.99,
+    "priceCurrent": 664.99,
     "priceOriginal": 905.87,
     "affiliateLink": "https://meli.la/2NdGqSi",
     "active": true,
     "featured": false,
     "rating": 4.6,
     "sold": 50000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5440891466",
@@ -1277,7 +1435,9 @@
     "featured": false,
     "rating": 4.7,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB3692355682",
@@ -1293,7 +1453,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7337553420",
@@ -1309,39 +1471,45 @@
     "featured": false,
     "rating": 4.9,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5087153391",
     "name": "Labirinto Magnético Educativo de Cores e Números",
     "slug": "labirinto-magnetico-educativo-de-cores-e-numeros",
     "category": "brinquedos",
-    "description": "Brinquedo educativo que trabalha coordenação motora, cores e números. Um dos mais vendidos no Mercado Livre (nota 5,0, mais de 1000 vendidos).",
+    "description": "Brinquedo educativo que trabalha coordenação motora, cores e números. Um dos mais vendidos no Mercado Livre (nota 5, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_606165-MLB117367168411_092026-AB.webp",
     "priceCurrent": 20.39,
     "priceOriginal": 58.99,
     "affiliateLink": "https://meli.la/3142akH",
     "active": true,
     "featured": false,
-    "rating": 5.0,
+    "rating": 5,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB8083252438",
     "name": "Boombox Karaokê Infantil Homem-Aranha",
     "slug": "boombox-karaoke-infantil-homem-aranha",
     "category": "brinquedos",
-    "description": "Caixinha de som com microfone para a criançada cantar. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1000 vendidos).",
+    "description": "Caixinha de som com microfone para a criançada cantar. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_976932-MLA99937745455_112025-AB.webp",
-    "priceCurrent": 90.07,
+    "priceCurrent": 97.9,
     "priceOriginal": 199.8,
     "affiliateLink": "https://meli.la/1WXKkWP",
     "active": true,
     "featured": false,
     "rating": 4.7,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7277411550",
@@ -1357,14 +1525,16 @@
     "featured": false,
     "rating": 4.8,
     "sold": 50000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB3721919431",
     "name": "Boneca Barbie Articulada Mattel",
     "slug": "boneca-barbie-articulada-mattel",
     "category": "brinquedos",
-    "description": "Barbie original Mattel com corpo articulado. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Barbie original Mattel com corpo articulado. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_914246-MLB113401533698_072026-AB.webp",
     "priceCurrent": 34.99,
     "priceOriginal": 59.9,
@@ -1373,7 +1543,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4483004175",
@@ -1389,7 +1561,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6865081868",
@@ -1405,7 +1579,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4552631927",
@@ -1421,7 +1597,9 @@
     "featured": false,
     "rating": 4.7,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4295188001",
@@ -1430,14 +1608,16 @@
     "category": "brinquedos",
     "description": "Jipe off-road com amortecedores e bateria recarregável. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_725150-MLA112600319145_062026-AB.webp",
-    "priceCurrent": 64.9,
+    "priceCurrent": 60,
     "priceOriginal": 149,
     "affiliateLink": "https://meli.la/2EcZuzq",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6542320288",
@@ -1453,7 +1633,9 @@
     "featured": false,
     "rating": 4.8,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6865311404",
@@ -1469,7 +1651,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6184147314",
@@ -1485,7 +1669,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7730249024",
@@ -1495,36 +1681,40 @@
     "description": "Set LEGO City com 94 peças. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 5 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_759573-MLA53667522020_022023-AB.webp",
     "priceCurrent": 73.22,
-    "priceOriginal": 99.99,
+    "priceOriginal": null,
     "affiliateLink": "https://meli.la/1MjKdcA",
     "active": true,
     "featured": false,
     "rating": 4.9,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7920602458",
     "name": "Drone E99 4K com Câmera Dupla e Wi-Fi",
     "slug": "drone-e99-4k-com-camera-dupla-e-wi-fi",
     "category": "drones",
-    "description": "Drone para iniciantes com duas câmeras, transmissão Wi-Fi e controle remoto. Um dos mais vendidos no Mercado Livre (nota 4,3, mais de 10 mil vendidos).",
+    "description": "Drone para iniciantes com duas câmeras, transmissão Wi-Fi e controle remoto. Um dos mais vendidos no Mercado Livre (nota 4,4, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_724125-MLA99523584644_122025-AB.webp",
     "priceCurrent": 114,
     "priceOriginal": 159,
     "affiliateLink": "https://meli.la/29zgT5W",
     "active": true,
     "featured": false,
-    "rating": 4.3,
+    "rating": 4.4,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5504706103",
     "name": "Mini Drone E88 com Câmera FPV Wi-Fi",
     "slug": "mini-drone-e88-com-camera-fpv-wi-fi",
     "category": "drones",
-    "description": "Mini drone com câmera HD e visão em tempo real pelo celular. Um dos mais vendidos no Mercado Livre (nota 4,5, mais de 1000 vendidos).",
+    "description": "Mini drone com câmera HD e visão em tempo real pelo celular. Um dos mais vendidos no Mercado Livre (nota 4,5, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_727869-MLA109799560982_042026-AB.webp",
     "priceCurrent": 102.66,
     "priceOriginal": 158,
@@ -1533,7 +1723,9 @@
     "featured": false,
     "rating": 4.5,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 118,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB4784104521",
@@ -1549,14 +1741,16 @@
     "featured": false,
     "rating": 4.4,
     "sold": 5000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5446552831",
     "name": "Drone E88 4K com 2 Baterias",
     "slug": "drone-e88-4k-com-2-baterias",
     "category": "drones",
-    "description": "Drone com câmera, ideal para iniciantes, acompanha 2 baterias. Um dos mais vendidos no Mercado Livre (nota 4,2, mais de 1000 vendidos).",
+    "description": "Drone com câmera, ideal para iniciantes, acompanha 2 baterias. Um dos mais vendidos no Mercado Livre (nota 4,2, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_702285-MLA80802875108_112024-AB.webp",
     "priceCurrent": 149.99,
     "priceOriginal": 188,
@@ -1565,14 +1759,16 @@
     "featured": false,
     "rating": 4.2,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5629076773",
     "name": "Mini Drone com Câmera para Iniciantes + 2 Baterias",
     "slug": "mini-drone-com-camera-para-iniciantes-2-baterias",
     "category": "drones",
-    "description": "Drone portátil e fácil de pilotar, para jovens e iniciantes. Um dos mais vendidos no Mercado Livre (nota 4,3, mais de 1000 vendidos).",
+    "description": "Drone portátil e fácil de pilotar, para jovens e iniciantes. Um dos mais vendidos no Mercado Livre (nota 4,3, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_749122-MLA111828254947_052026-AB.webp",
     "priceCurrent": 143,
     "priceOriginal": null,
@@ -1581,14 +1777,16 @@
     "featured": false,
     "rating": 4.3,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB3966896837",
     "name": "Bolsa para Drone DJI Mini e Air",
     "slug": "bolsa-para-drone-dji-mini-e-air",
     "category": "drones",
-    "description": "Bag acolchoada para transportar drones DJI Mini, Mavic e Air. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1000 vendidos).",
+    "description": "Bag acolchoada para transportar drones DJI Mini, Mavic e Air. Um dos mais vendidos no Mercado Livre (nota 4,9, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_749079-MLA99494829008_112025-AB.webp",
     "priceCurrent": 159,
     "priceOriginal": 199,
@@ -1597,14 +1795,16 @@
     "featured": false,
     "rating": 4.9,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB4573285341",
     "name": "Kit 2 Baterias para Drone E88 / E99 1800 mAh",
     "slug": "kit-2-baterias-para-drone-e88-e99-1800-mah",
     "category": "drones",
-    "description": "Baterias extras para voar por mais tempo. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1000 vendidos).",
+    "description": "Baterias extras para voar por mais tempo. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_694923-MLA99500553844_112025-AB.webp",
     "priceCurrent": 59,
     "priceOriginal": null,
@@ -1613,7 +1813,9 @@
     "featured": false,
     "rating": 4.7,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5782979888",
@@ -1629,7 +1831,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 500,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB6556575264",
@@ -1645,7 +1849,9 @@
     "featured": false,
     "rating": 4.9,
     "sold": 100000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB7804684282",
@@ -1654,14 +1860,16 @@
     "category": "eletronicos-tecnologia",
     "description": "Controle sem fio original Microsoft, também compatível com PC. Um dos mais vendidos no Mercado Livre (nota 4,8, mais de 50 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_791846-MLU70663323517_072023-AB.webp",
-    "priceCurrent": 379.53,
-    "priceOriginal": 459.2,
+    "priceCurrent": 459.2,
+    "priceOriginal": null,
     "affiliateLink": "https://meli.la/118RLz3",
     "active": true,
     "featured": false,
     "rating": 4.8,
     "sold": 50000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB5811879470",
@@ -1677,23 +1885,27 @@
     "featured": false,
     "rating": 4.7,
     "sold": 250000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": 56.9,
+    "priceNote": "no Pix"
   },
   {
     "id": "MLB5622892279",
     "name": "Headset Gamer RGB com Microfone",
     "slug": "headset-gamer-rgb-com-microfone",
     "category": "eletronicos-tecnologia",
-    "description": "Fone gamer com LED RGB, compatível com PC, consoles e celular. Um dos mais vendidos no Mercado Livre (nota 5,0, mais de 1000 vendidos).",
+    "description": "Fone gamer com LED RGB, compatível com PC, consoles e celular. Um dos mais vendidos no Mercado Livre (nota 5, mais de 1 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_911287-MLA117801296907_092026-AB.webp",
     "priceCurrent": 48.9,
     "priceOriginal": 78.9,
     "affiliateLink": "https://meli.la/2wsVKs9",
     "active": true,
     "featured": false,
-    "rating": 5.0,
+    "rating": 5,
     "sold": 1000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": null
   },
   {
     "id": "MLB7859882156",
@@ -1702,13 +1914,15 @@
     "category": "eletronicos-tecnologia",
     "description": "Cadeira gamer reclinável e confortável para longas partidas. Um dos mais vendidos no Mercado Livre (nota 4,7, mais de 10 mil vendidos).",
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_951583-MLA105697862101_012026-AB.webp",
-    "priceCurrent": 390.36,
+    "priceCurrent": 426.64,
     "priceOriginal": 899.9,
     "affiliateLink": "https://meli.la/2BMb7au",
     "active": true,
     "featured": false,
     "rating": 4.7,
     "sold": 10000,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-04",
+    "priceOther": null,
+    "priceNote": "com cupom"
   }
 ]

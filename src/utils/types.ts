@@ -21,4 +21,8 @@ export interface Product {
   rating?: number;
   sold?: number;
   checkedAt?: string;
+  /** Preço em outros meios de pagamento, quando o preço principal é no Pix */
+  priceOther?: number | null;
+  /** Condição do preço principal: 'no Pix' ou 'com cupom' */
+  priceNote?: string | null;
 }

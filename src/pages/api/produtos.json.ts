@@ -9,7 +9,8 @@ export function GET() {
     i: p.image,
     p: p.priceCurrent,
     c: catName[p.category] ?? '',
-    s: p.sold ?? 0
+    s: p.sold ?? 0,
+    l: p.affiliateLink
   }));
   return new Response(JSON.stringify(data), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 }

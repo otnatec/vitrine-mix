@@ -71,7 +71,9 @@ const productLd = {
             {product.priceOriginal && product.priceOriginal > product.priceCurrent && (
               <span class="original">{formatBRL(product.priceOriginal)}</span>
             )}
+            {product.priceNote && <span class="cond">{product.priceNote}</span>}
           </div>
+          {product.priceOther && <p class="other-price">ou {formatBRL(product.priceOther)} em outros meios de pagamento</p>}
           {discount && <p class="save">Economia de {discount}% em relação ao preço anterior informado.</p>}
           <p class="price-note">{checked ? `Preço verificado em ${checked}. ` : ''}Preço exibido como referência. Confira preço e disponibilidade atual no Mercado Livre.</p>
         </div>
@@ -97,7 +99,7 @@ const productLd = {
   <div class="buy-bar" aria-label="Comprar no Mercado Livre">
     <img src={product.image} alt="" width="48" height="48" loading="lazy" />
     <div class="buy-info">
-      <span class="buy-price">{formatBRL(product.priceCurrent)}</span>
+      <span class="buy-price">{formatBRL(product.priceCurrent)}{product.priceNote && <small> {product.priceNote}</small>}</span>
       {discount && <span class="buy-off">-{discount}%</span>}
     </div>
     <a class="btn btn-primary buy-btn" href={product.affiliateLink} target="_blank" rel="sponsored nofollow noopener">Ver no Mercado Livre</a>
@@ -122,6 +124,8 @@ const productLd = {
 
 
 <style>
+  .cond { font-size: 0.85rem; font-weight: 700; color: #1a8f3c; background: #e8f7ee; padding: 0.15rem 0.6rem; border-radius: 999px; align-self: center; }
+  .other-price { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.92rem; }
   .rating-line { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.95rem; }
   .rating-line strong { color: var(--navy); }
   .stars-txt { color: #f5a623; }
@@ -155,6 +159,7 @@ const productLd = {
     .buy-bar img { width: 44px; height: 44px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); background: #fff; flex: none; }
     .buy-info { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
     .buy-price { font-weight: 800; color: var(--navy); font-size: 1.1rem; white-space: nowrap; }
+    .buy-price small { font-size: 0.7rem; font-weight: 700; color: #1a8f3c; }
     .buy-off { font-size: 0.75rem; font-weight: 800; color: #1a8f3c; }
     .buy-btn { margin-left: auto; padding: 0.75rem 1rem; font-size: 0.92rem; white-space: nowrap; }
   }
