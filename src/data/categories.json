@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "slug": "eletronicos-tecnologia",
     "name": "Eletrônicos e Tecnologia",
@@ -40,6 +40,20 @@
     "description": "Produtos para o conforto, alimentação e cuidado dos seus pets.",
     "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80",
     "icon": "paw"
+  },
+  {
+    "slug": "brinquedos",
+    "name": "Brinquedos e Jogos",
+    "description": "Brinquedos, jogos e diversão para todas as idades.",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_892350-MLA104678965010_012026-AB.webp",
+    "icon": "toy"
+  },
+  {
+    "slug": "drones",
+    "name": "Drones e Câmeras",
+    "description": "Drones, câmeras de ação e acessórios para registrar tudo do alto.",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_724125-MLA99523584644_122025-AB.webp",
+    "icon": "drone"
   },
   {
     "slug": "ofertas-oportunidades",

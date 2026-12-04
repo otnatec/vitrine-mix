@@ -13,7 +13,9 @@ const catThumbs: Record<string, string | undefined> = {
   'beleza-cuidados-pessoais': imgOf('MLB2779401126'),
   'moda-acessorios': imgOf('MLB4765885091'),
   'ferramentas': imgOf('MLB5829996294'),
-  'pet-shop': imgOf('MLB5359270804')
+  'pet-shop': imgOf('MLB5359270804'),
+  'brinquedos': imgOf('MLB6184147314'),
+  'drones': imgOf('MLB7920602458')
 };
 const cats = categories.filter((c) => c.slug !== 'ofertas-oportunidades');
 
@@ -198,7 +200,7 @@ const promoBanners = [
 
   /* ---------- CATEGORIAS ---------- */
   .cats-section { padding: 1.25rem 0 0.5rem; }
-  .cat-strip { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 0.85rem; }
+  .cat-strip { display: grid; grid-template-columns: repeat(9, minmax(0,1fr)); gap: 0.7rem; }
   .cat-card {
     display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0.9rem 0.6rem 1rem;
     border-radius: 14px; background: linear-gradient(180deg, #ffffff 0%, #eef3fb 100%); border: 1px solid var(--border);
@@ -240,7 +242,7 @@ const promoBanners = [
 
   /* ---------- RESPONSIVO ---------- */
   @media (max-width: 1100px) {
-    .cat-strip { grid-template-columns: repeat(4, minmax(0,1fr)); }
+    .cat-strip { grid-template-columns: repeat(5, minmax(0,1fr)); }
     .hero-person { width: 340px; height: 340px; }
     .hp-3 { width: 140px; height: 140px; }
   }
